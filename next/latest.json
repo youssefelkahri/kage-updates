@@ -1,7 +1,7 @@
 {
- "code": 272,
- "name": "2.0.37",
- "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
- "sha256": "91a132d7e50f9ad305f0bcf81fdb586bfafa22831394bfdc296732bc89ade422",
- "notes": "ثيم واحد منظم، رئيسية وبحث «اكتشف» جديدان، صفحة العمل تتمدد بالسحب، حركة صفحات موحدة، مكتبة وإعدادات جديدة"
+  "code": 282,
+  "name": "2.0.47",
+  "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
+  "sha256": "9cab76d4774474d98509aaa7151075b36a6c0f0e2c551b16f13938133b0d0801",
+  "notes": "التلفاز: الرئيسية بقيم NuvioTV الموحدة (الصورة 72٪، الصفوف في النصف السفلي، إطار أبيض للتحديد)، حركة ريموت أنعم. الهاتف: تبويب «الإعدادات»."
 }
