@@ -1,7 +1,7 @@
 {
-  "code": 296,
-  "name": "2.0.61",
-  "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
-  "sha256": "78184f7a9b4f6e6d2cd43a690b189cbcc80a77360b29505fa7f2803351bf3a88",
-  "notes": "تخفيف كبير: حفظ أقل، الصفحات لا تُعاد حسابها أثناء المشاهدة، صور أسرع وأخف، الرئيسية لا تقفز، حذف كاش آمن، مطابقة حلقات أسرع، وتشفير رمز المالك."
+ "code": 297,
+ "name": "2.0.62",
+ "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
+ "sha256": "37c1908e0818e0a3d699ae48d8fef92fea1aa99d593117794f5cc3acc93cd366",
+ "notes": "الوضع الفاتح (حسب النظام / داكن / فاتح) في الإعدادات › المظهر · المشغل ينتظر رابطاً عربياً أو 720 فأعلى · إصلاحات في البحث والرئيسية وصفحة العمل على التلفاز"
 }
