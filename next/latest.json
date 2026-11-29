@@ -1,7 +1,7 @@
 {
- "code": 304,
- "name": "2.0.69",
+ "code": 305,
+ "name": "2.0.70",
  "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
- "sha256": "cba4359bfc875c1b5162eb39fee6d0d93f2d3b5ffa556eac9b10ccafac2fc062",
- "notes": "ملف الطفل: تبويب الإعدادات يفتح «الملفات الشخصية» للعودة · الوضع الداكن ووضع الكتالوج افتراضيان"
+ "sha256": "73a6f23dd63bd258f59571990ed5b66afa685275a65ae6c25ea69736d534773b",
+ "notes": "جديد: «مباشر» — قنوات من قوائمك (M3U / Xtream) ومن إضافات البث، المفضلة، وتغيير القناة بـ ↑ ↓ في التلفاز"
 }
