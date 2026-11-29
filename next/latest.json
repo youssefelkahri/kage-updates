@@ -1,7 +1,7 @@
 {
- "code": 303,
- "name": "2.0.68",
+ "code": 304,
+ "name": "2.0.69",
  "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
- "sha256": "423528489efad97d0b027cbca591b0298c29608740ff59d2c63e9d4cb60b0f7f",
- "notes": "العربية والإنجليزية: تظليل لوحة الإيقاف في جهة النص · كل نص يأخذ اتجاه لغته · الأسهم تنقلب حسب اللغة"
+ "sha256": "cba4359bfc875c1b5162eb39fee6d0d93f2d3b5ffa556eac9b10ccafac2fc062",
+ "notes": "ملف الطفل: تبويب الإعدادات يفتح «الملفات الشخصية» للعودة · الوضع الداكن ووضع الكتالوج افتراضيان"
 }
