@@ -1,7 +1,7 @@
 {
- "code": 305,
- "name": "2.0.70",
+ "code": 307,
+ "name": "2.0.72",
  "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
- "sha256": "73a6f23dd63bd258f59571990ed5b66afa685275a65ae6c25ea69736d534773b",
- "notes": "جديد: «مباشر» — قنوات من قوائمك (M3U / Xtream) ومن إضافات البث، المفضلة، وتغيير القناة بـ ↑ ↓ في التلفاز"
+ "sha256": "92d1a9842deefc73dfe60edce5272a404ea3b55d32ac2de2963aff6afbf60bd4",
+ "notes": "«مباشر» بتصميم جديد: مشغل صغير داخل الصفحة، المجموعات والقنوات في قائمتين · روابط get.php تعمل كحساب Xtream · إخفاء أي مصدر"
 }
