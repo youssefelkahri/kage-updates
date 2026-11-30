@@ -1,7 +1,7 @@
 {
- "code": 319,
- "name": "2.0.84",
+ "code": 320,
+ "name": "2.0.85",
  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/main/media/KageMedia.apk",
- "sha256": "5ec4e7307ef851da96859bbe63fd75184cffcf15cc9bb5941ecda94a3efe34eb",
- "notes": "البحث يعمل مع الإضافات الحديثة (مثل StreamPlay)"
+ "sha256": "6596a726eca75293977c1e48bd61d48a2280c8fd0b5b5e6de12c25953cc70055",
+ "notes": "مخزون البث (5/10/15/20 ث) يغطي الانقطاع القصير · لا تظهر شاشة الخمول أثناء تحميل البث · الحلقة المنزّلة تُحفظ معها ترجمتها"
 }
