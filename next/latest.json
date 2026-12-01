@@ -1,7 +1,7 @@
 {
- "code": 341,
- "name": "2.1.6",
+ "code": 342,
+ "name": "2.1.7",
  "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
- "sha256": "d2f849838a21242245873989548e0c0b2b206516bbed73adf48fc23fb99f85a5",
- "notes": "ربط أدق بالكتالوج (TMDB ثم elCinema بالاسم والسنة)، كل حلقات المصدر في صفحة العمل، أشياء الهاتف في التلفاز والعكس"
+ "sha256": "a2e38c1ea056dd7265c607a62e3b132bfa5ccde7311a12ac430f12756c2b67b4",
+ "notes": "صور وأسماء حلقات الكتالوج الناقصة من المصدر"
 }
