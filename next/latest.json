@@ -1,7 +1,7 @@
 {
- "code": 340,
- "name": "2.1.5",
+ "code": 341,
+ "name": "2.1.6",
  "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
- "sha256": "3d91ae2b6818d6f56ebd1764fd6b12ccc824fae5f0545922326aa33c84bbd2a9",
- "notes": "قصص MovieBox وأسماؤه بلغة التطبيق (تجربة)"
+ "sha256": "d2f849838a21242245873989548e0c0b2b206516bbed73adf48fc23fb99f85a5",
+ "notes": "ربط أدق بالكتالوج (TMDB ثم elCinema بالاسم والسنة)، كل حلقات المصدر في صفحة العمل، أشياء الهاتف في التلفاز والعكس"
 }
