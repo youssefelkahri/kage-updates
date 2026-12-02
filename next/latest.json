@@ -1,7 +1,7 @@
 {
- "code": 351,
- "name": "2.5.0",
+ "code": 352,
+ "name": "2.5.1",
  "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
- "sha256": "6e205334f4546495945497bccdbe5c336d823fc1034c7f85a72aca0d633e2112",
- "notes": "تنظيف: تقسيم المشغّل وصفحة الكتالوج، طريق واحد للمكتبة في صفحتي العمل"
+ "sha256": "2c954ae311629ba13d97278061e4e95b9210524c8cd0691538796204fe918a84",
+ "notes": "محرك التشغيل Media3 1.9.4، نافذة صغيرة للبث المباشر في الهاتف"
 }
