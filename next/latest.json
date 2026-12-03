@@ -1,7 +1,7 @@
 {
- "code": 365,
- "name": "2.6.12",
+ "code": 366,
+ "name": "2.6.13",
  "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
- "sha256": "4532d9df0b5404b58f2d083e038ab4d09384260917dbe3bbfd30af10e7e4f912",
- "notes": "بحث أسرع: الكيبورد يفتح وحده والمصادر تُسأل وأنت تكتب، وتنقية داخلية"
+ "sha256": "5c3a10cfa41c0b7c2403ce0d4241e8e816d7bb932122ba161d331d92b8b8ec31",
+ "notes": "قياس صحيح لزمن فتح التطبيق والعودة من الخلفية في «حول التطبيق»"
 }
