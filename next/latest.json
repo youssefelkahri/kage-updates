@@ -1,7 +1,7 @@
 {
- "code": 366,
- "name": "2.6.13",
- "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
- "sha256": "5c3a10cfa41c0b7c2403ce0d4241e8e816d7bb932122ba161d331d92b8b8ec31",
- "notes": "قياس صحيح لزمن فتح التطبيق والعودة من الخلفية في «حول التطبيق»"
+  "code": 367,
+  "name": "2.6.14",
+  "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
+  "sha256": "2113cd9149cd979c9e9e48949322b0d6a5dfdc8c0724c1d9a3a053698cab243d",
+  "notes": "التلفاز: علب أندرويد العادية تُعرف كتلفاز + خيار «نوع الجهاز»، «المواسم» في صفحة العمل، الإعدادات تتحول إلى أيقونات، الصفحات في الوسط، الريموت يبدأ من أول عنصر. الهاتف: زر «إلغاء الربط»."
 }
