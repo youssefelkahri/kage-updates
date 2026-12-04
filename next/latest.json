@@ -1,7 +1,7 @@
 {
-  "code": 382,
-  "name": "2.6.29",
+  "code": 390,
+  "name": "2.6.37",
   "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
-  "sha256": "326d532ab74d1c925cf8cf15a78eb70585eb460585770a3030c23b1508692859",
-  "notes": "تجاوز تحقق Cloudflare Turnstile تلقائياً لكل المصادر."
+  "sha256": "96c9245b78fa0d9eed0c9b2900579f6782bcfd731bd91e328a4ad8a060bee851",
+  "notes": "وضع الكتالوج بطريقة StreamPlay: «شاهد» يسأل كل الإضافات بترتيبك، وسيرفرات كل المصادر في المشغل. مطابقة أدق بقاعدة الاحتواء."
 }
