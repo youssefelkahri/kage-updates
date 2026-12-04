@@ -1,7 +1,7 @@
 {
-  "code": 381,
-  "name": "2.6.28",
+  "code": 382,
+  "name": "2.6.29",
   "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk",
-  "sha256": "3bc3f459fbe1bef5caff280c517b4d272691a768da9c9c274e773760bc9a2766",
-  "notes": "التلفاز: في صفحات الإضافات يبدأ الريموت على أول مصدر بدل حقل البحث."
+  "sha256": "326d532ab74d1c925cf8cf15a78eb70585eb460585770a3030c23b1508692859",
+  "notes": "تجاوز تحقق Cloudflare Turnstile تلقائياً لكل المصادر."
 }
