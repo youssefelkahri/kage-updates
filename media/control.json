@@ -206,7 +206,7 @@
     },
     "orderManual": true
   },
-  "disabled": true,
+  "disabled": false,
   "requireCode": true,
   "message": "",
   "minCode": 160,
