@@ -207,7 +207,7 @@
     "orderManual": true
   },
   "disabled": false,
-  "requireCode": true,
+  "requireCode": false,
   "message": "",
   "minCode": 160,
   "graceDays": 3,
