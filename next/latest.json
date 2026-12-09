@@ -1,7 +1,7 @@
 {
- "code": 421,
- "name": "3.6.2",
- "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=421",
- "sha256": "8202e328a37575a9158989623d10cad8c5812d8eb96263490ac5973b75541c7a",
- "notes": "ون بيس في MovieBox (النسخة الأصلية لكل الحلقات، Arabic sub حيث يصح رقمها) وفي TimeMovies؛ سبب «لم يجد» صار يذكر العمل نفسه."
+ "code": 422,
+ "name": "3.6.3",
+ "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=422",
+ "sha256": "327760f37638e1aa257fccb42e951da0bbfb9625c91bbfe0ad7b57a631de463a",
+ "notes": "صفحة العمل تجلب روابط MovieBox وEgyWatch ومصدر ثالث مسبقاً، فيبدأ التشغيل فوراً والباقي في المشغّل."
 }
