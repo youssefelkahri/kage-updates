@@ -1,7 +1,7 @@
 {
- "code": 426,
- "name": "3.6.7",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/d90e3493ab15faa5b47888e446b981d32261d0d1/next/Kage.apk",
- "sha256": "418f8237c059fa8d4eda91f57eb6a787a00f7cd3fa4261951c74e61a41616334",
- "notes": "التلفاز يعمل بطريقة الهاتف نفسها؛ أسماء العمل من TMDB تُعاد إن لم تصل؛ MovieBox: بلد الإنتاج والسنة في المطابقة."
+ "code": 427,
+ "name": "3.6.8",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/efe4203eaad976d306ca9d09262cd0f25f77b312/next/Kage.apk",
+ "sha256": "daec0909d497af4cb022b1c7ce6a6b03df5eada4c00960f776b7b8ddb2e81f1d",
+ "notes": "MovieBox بالإنجليزية دائماً (يجد الأعمال التي كان يردّها بالعربية)؛ البحث: الاسم الإنجليزي أولاً ثم اسم العمل بلغته الأصلية."
 }
