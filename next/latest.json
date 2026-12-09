@@ -1,7 +1,7 @@
 {
- "code": 420,
- "name": "3.6.1",
- "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=420",
- "sha256": "c9714dacea64c269a509c738060c761750fef0358d633e066f0cb3b052ca2be3",
- "notes": "ون بيس والأنميات الطويلة تُوجد في المصادر؛ الإعلان عاد مُصلحاً (لا يتوقف بلا سبب) وفي الرئيسية أيضاً، ويُوقف من الإعدادات › الإعلان."
+ "code": 421,
+ "name": "3.6.2",
+ "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=421",
+ "sha256": "8202e328a37575a9158989623d10cad8c5812d8eb96263490ac5973b75541c7a",
+ "notes": "ون بيس في MovieBox (النسخة الأصلية لكل الحلقات، Arabic sub حيث يصح رقمها) وفي TimeMovies؛ سبب «لم يجد» صار يذكر العمل نفسه."
 }
