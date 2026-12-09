@@ -1,7 +1,7 @@
 {
- "code": 423,
- "name": "3.6.4",
- "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=423",
- "sha256": "b4fc77d6a04d34acbf6e3d1a02af05683d324829078e88925606ecc65603f982",
- "notes": "الجودة الأعلى أولاً (التلفاز خاصة)؛ الإعلان: يتوقف في وضع الخمول، صوت الرئيسية حسب الإعدادات، لا يتوقف بلا سبب، ويبدأ أسرع."
+ "code": 424,
+ "name": "3.6.5",
+ "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=424",
+ "sha256": "cca04ef1a62cbaef0910f19a419a2906641828f63df471313f75acb06bedaa7a",
+ "notes": "تجربة: أدوات البناء القديمة (قبل AGP 9)؛ المشغّل بلا بدء بأعلى جودة؛ التحديد ثابت في بداية الحلقة؛ قائمة المصادر ثابتة؛ صف التلفاز مع المرور السريع؛ القصة تختفي أثناء الإعلان."
 }
