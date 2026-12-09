@@ -1,7 +1,7 @@
 {
- "code": 425,
- "name": "3.6.6",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/21aa94a9d725165ef0e74b717ca4408970a171c4/next/Kage.apk",
- "sha256": "5bd5589db7d809386a33d69ea0f70624073456a31c1ce07186a110d8d8ee60af",
- "notes": "بعد بدء الصورة يُسأل مصدر واحد في كل مرة ولا تُفحص الروابط؛ MovieBox يُنتظر 4 ثوانٍ؛ الجودة العالية من البداية."
+ "code": 426,
+ "name": "3.6.7",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/d90e3493ab15faa5b47888e446b981d32261d0d1/next/Kage.apk",
+ "sha256": "418f8237c059fa8d4eda91f57eb6a787a00f7cd3fa4261951c74e61a41616334",
+ "notes": "التلفاز يعمل بطريقة الهاتف نفسها؛ أسماء العمل من TMDB تُعاد إن لم تصل؛ MovieBox: بلد الإنتاج والسنة في المطابقة."
 }
