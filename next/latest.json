@@ -1,7 +1,7 @@
 {
- "code": 419,
- "name": "3.6.0",
- "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=419",
- "sha256": "2768628b96afb86c27fcc26aeb69e66db50364898e77d77b785481bbbbd3fb12",
- "notes": "أدوات البناء الجديدة (AGP 9 وCompose 1.12)؛ الإعلان متوقف مؤقتاً حتى يُصلح."
+ "code": 420,
+ "name": "3.6.1",
+ "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=420",
+ "sha256": "c9714dacea64c269a509c738060c761750fef0358d633e066f0cb3b052ca2be3",
+ "notes": "ون بيس والأنميات الطويلة تُوجد في المصادر؛ الإعلان عاد مُصلحاً (لا يتوقف بلا سبب) وفي الرئيسية أيضاً، ويُوقف من الإعدادات › الإعلان."
 }
