@@ -1,7 +1,7 @@
 {
- "code": 428,
- "name": "3.6.9",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b17eb0469d781f8f01b4191f5ca3630b89667978/next/Kage.apk",
- "sha256": "e4b2d8f4a5957e5ab5f8c4e2493faaa57bf9899aba1086122f407234c15acaa8",
- "notes": "المطابقة: يُقبل العمل إذا اختلف اسمه العربي بكلمة واحدة (ليست رقماً) وطابق النوع والسنة، أو إذا طابق رقم TMDB في صفحته."
+ "code": 429,
+ "name": "3.7.0",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/e2fd0f6803286a3268a722d241804c6dc7a444e6/next/Kage.apk",
+ "sha256": "3c6740cbbb4ac49dbf281e22178816540a83ddaccd97a11c3d6f91739f2aff26",
+ "notes": "One Piece في MovieBox: ترجمة عربية (Arabic sub) ترجع برقمها مصحّحاً؛ باقي الأعمال الطويلة تعطي كل نسخها كما كانت."
 }
