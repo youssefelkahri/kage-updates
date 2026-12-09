@@ -1,7 +1,7 @@
 {
- "code": 431,
- "name": "3.7.2",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/8118f87498c96467155424a86204aeb8fe7ec987/next/Kage.apk",
- "sha256": "f2ab41f9ba82e2a8bda7f3f7afd5ce1ff0083fd3f218c6e927ad8b198f14441e",
- "notes": "رئيسية التلفاز: الصفوف تبدأ من أولها، الإعلان يتوقف عند التنقل، طلبات أقل؛ البحث والإعدادات وصفحة العمل والمكتبة؛ المشغّل يبدأ بأعلى جودة وتعود الجودة بعد البطء."
+ "code": 432,
+ "name": "3.7.3",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/c2f64a3a81cda80d317397e440657ee28825cb68/next/Kage.apk",
+ "sha256": "c2161294b480d9b890767bcc285a21fa559ecf5a47b955a96453832f583b2bb2",
+ "notes": "المشغّل في التلفاز: الجودة لا تتغير وحدها، مشغّل واحد فقط، الريموت أولاً، أخف أثناء المشاهدة؛ زر «أرسل تقريراً تقنياً» في الإعدادات › حول."
 }
