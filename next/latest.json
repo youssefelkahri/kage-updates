@@ -1,7 +1,7 @@
 {
- "code": 427,
- "name": "3.6.8",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/efe4203eaad976d306ca9d09262cd0f25f77b312/next/Kage.apk",
- "sha256": "daec0909d497af4cb022b1c7ce6a6b03df5eada4c00960f776b7b8ddb2e81f1d",
- "notes": "MovieBox بالإنجليزية دائماً (يجد الأعمال التي كان يردّها بالعربية)؛ البحث: الاسم الإنجليزي أولاً ثم اسم العمل بلغته الأصلية."
+ "code": 428,
+ "name": "3.6.9",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b17eb0469d781f8f01b4191f5ca3630b89667978/next/Kage.apk",
+ "sha256": "e4b2d8f4a5957e5ab5f8c4e2493faaa57bf9899aba1086122f407234c15acaa8",
+ "notes": "المطابقة: يُقبل العمل إذا اختلف اسمه العربي بكلمة واحدة (ليست رقماً) وطابق النوع والسنة، أو إذا طابق رقم TMDB في صفحته."
 }
