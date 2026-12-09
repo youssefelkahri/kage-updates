@@ -1,7 +1,7 @@
 {
  "code": 424,
  "name": "3.6.5",
- "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=424",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/a759d797e91d4ee52ce7e1bf973343ba4dfda015/next/Kage.apk",
  "sha256": "cca04ef1a62cbaef0910f19a419a2906641828f63df471313f75acb06bedaa7a",
  "notes": "تجربة: أدوات البناء القديمة (قبل AGP 9)؛ المشغّل بلا بدء بأعلى جودة؛ التحديد ثابت في بداية الحلقة؛ قائمة المصادر ثابتة؛ صف التلفاز مع المرور السريع؛ القصة تختفي أثناء الإعلان."
 }
