@@ -1,7 +1,7 @@
 {
- "code": 430,
- "name": "3.7.1",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/f92fc1faf967ca777525dbda5ee85c8dd3389b9f/next/Kage.apk",
- "sha256": "182f1e336375f3a24ea0a4d3748ce6bc4d66a183e5a6b0cc9b169bac239d0b6c",
- "notes": "صفوف التلفاز تتحرك كما في Nuvio وصورة الإطار فورية؛ الإعلان بقواعد Nuvio (مرة واحدة، أي زر يوقفه)؛ تحديد لا يقفز؛ بدء أخف."
+ "code": 431,
+ "name": "3.7.2",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/8118f87498c96467155424a86204aeb8fe7ec987/next/Kage.apk",
+ "sha256": "f2ab41f9ba82e2a8bda7f3f7afd5ce1ff0083fd3f218c6e927ad8b198f14441e",
+ "notes": "رئيسية التلفاز: الصفوف تبدأ من أولها، الإعلان يتوقف عند التنقل، طلبات أقل؛ البحث والإعدادات وصفحة العمل والمكتبة؛ المشغّل يبدأ بأعلى جودة وتعود الجودة بعد البطء."
 }
