@@ -1,7 +1,7 @@
 {
- "code": 422,
- "name": "3.6.3",
- "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=422",
- "sha256": "327760f37638e1aa257fccb42e951da0bbfb9625c91bbfe0ad7b57a631de463a",
- "notes": "صفحة العمل تجلب روابط MovieBox وEgyWatch ومصدر ثالث مسبقاً، فيبدأ التشغيل فوراً والباقي في المشغّل."
+ "code": 423,
+ "name": "3.6.4",
+ "url": "https://github.com/youssefelkahri/kage-updates/raw/main/next/Kage.apk?v=423",
+ "sha256": "b4fc77d6a04d34acbf6e3d1a02af05683d324829078e88925606ecc65603f982",
+ "notes": "الجودة الأعلى أولاً (التلفاز خاصة)؛ الإعلان: يتوقف في وضع الخمول، صوت الرئيسية حسب الإعدادات، لا يتوقف بلا سبب، ويبدأ أسرع."
 }
