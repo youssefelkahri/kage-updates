@@ -1,7 +1,7 @@
 {
- "code": 448,
- "name": "3.9.4",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/23910cfc26aea1a1249bce5bddc44f45073b49d6/next/Kage.apk",
- "sha256": "8e1f09c6128b831bcf8c1aad1a3c4939a2b887a56608a1252a4c431b3476c1ab",
- "notes": "شاهد معاً بطريقة جديدة: صاحب الغرفة يختار والعمل يُفتح وحده عند من ينضم، وقائمة بمن في الغرفة. مشغّل واحد للهاتف واللوحي والتلفاز. «أنت تشاهد» عند الإيقاف."
+ "code": 449,
+ "name": "3.9.5",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/10d82d8b6311c3d4d032d23751a5498c7070deb9/next/Kage.apk",
+ "sha256": "617606d59a56c96df3ee40f60466670aadfb635f132635dcaea7c80081a8fac0",
+ "notes": "«ابحث في مصدر» من داخل المشغّل، البحث في التلفاز يبدأ على آخر ما بحثت عنه بدل الخانة، ترجمة شاهد معاً."
 }
