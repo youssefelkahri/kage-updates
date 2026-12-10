@@ -1,7 +1,7 @@
 {
- "code": 436,
- "name": "3.8.2",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/c5bde9b6f5fb89fc3144f76c12b24aee9d766f36/next/Kage.apk",
- "sha256": "4dbce9b288f87bd6aee9f9949aa91f1a0fe311ba76b86c8abc0afff746ec9565",
- "notes": "إعدادات مرتبة: نفس الأقسام في الهاتف والتلفاز؛ «شاهد معاً» عادت للهاتف؛ حُذف مؤقت النوم ومطابقة الإطارات وقفل التطبيق؛ أدوات بناء أحدث."
+ "code": 437,
+ "name": "3.8.3",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/210cebf0dc7556785a1668c495842ad9e0ddb255/next/Kage.apk",
+ "sha256": "b9eae2d36e9ff01b9dd24330fd06d619cdf42b2d2dfe8370a7c398d25f252fcb",
+ "notes": "جلسة التشخيص في الإعدادات › حول: ساعة يُسجَّل فيها كل شيء ويُرسل وحده؛ إعلان صفحة العمل في الهاتف لا يعمل تحت المشغّل."
 }
