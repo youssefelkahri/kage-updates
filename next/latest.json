@@ -1,7 +1,7 @@
 {
- "code": 437,
- "name": "3.8.3",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/210cebf0dc7556785a1668c495842ad9e0ddb255/next/Kage.apk",
- "sha256": "b9eae2d36e9ff01b9dd24330fd06d619cdf42b2d2dfe8370a7c398d25f252fcb",
- "notes": "جلسة التشخيص في الإعدادات › حول: ساعة يُسجَّل فيها كل شيء ويُرسل وحده؛ إعلان صفحة العمل في الهاتف لا يعمل تحت المشغّل."
+ "code": 438,
+ "name": "3.8.4",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2098b4c16cf6402292b5ee9129d00b8f4ab32709/next/Kage.apk",
+ "sha256": "1e448b0689c0a9ba8d25360a8d2ace3fbc8a3451125324a23dd313c2373fddc5",
+ "notes": "«المصادر» في صفحة عمل الكتالوج: ما وجده كل مصدر، «ليس هذا العمل»، البحث في مصدر والربط يدوياً؛ إعلانات IMDb أولاً؛ تشغيل أسرع: الرابط الأخير للحلقة، وتجاوز الخادم المعطّل."
 }
