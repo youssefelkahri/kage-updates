@@ -1,7 +1,7 @@
 {
- "code": 434,
- "name": "3.8.0",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/834e45fe01b6cbd8ddfb433853aa150c0c0119d0/next/Kage.apk",
- "sha256": "17f8e27acbc3a74df4d4df84df023ccb5e358d98f8fe44e474118f8c615759df",
- "notes": "المشغّل لا يتجمد عند وصول الروابط؛ وضع المشاهدة (لا شيء يعمل بجانب المشغّل)؛ الصورة الكبيرة تعود بعد المشغّل؛ الكتالوج أخف؛ المشغّل يبدأ من موضع التوقف."
+ "code": 435,
+ "name": "3.8.1",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/e70f3a8a682e0ddbe301ba1164ff846e08ee48d4/next/Kage.apk",
+ "sha256": "6d476b0a53da4d5c06e164b4ab36edf6d4acf09859ef3266d1f6732f32af61ae",
+ "notes": "خلفية صفحة العمل تظهر عند فتح عمل من «أكمل المشاهدة» في وضع الكتالوج."
 }
