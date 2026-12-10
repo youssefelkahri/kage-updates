@@ -1,7 +1,7 @@
 {
- "code": 452,
- "name": "3.9.8",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b5d11a00e08bf411905f1118c081cc44e2f01f2d/next/Kage.apk",
- "sha256": "d0cc291633044d08c028ee48eb969b18445ba7699807ea2dabc6ef1d862637de",
- "notes": "مشغّل الهاتف: من البداية والتكبير وشاهد معاً ظاهرة، وحُذفت ملاحظة «توقفتَ عند». توحيد داخلي للألوان والمسافات والخطوط دون تغيير الشكل."
+ "code": 453,
+ "name": "3.9.9",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/4cdc469e56db42294427f1d513dc345c810262ed/next/Kage.apk",
+ "sha256": "710485e6f452ec5c64ec509706bbea6343cbb464337afb6960ad8b42dc3c20ed",
+ "notes": "تصميم موحّد في كل التطبيق (الهاتف والتلفاز): زر دائري واحد، حبوب وبطاقات وخانات موحّدة، الإعدادات والإضافات أسطر، إشعار واحد داخل التطبيق، ألوان وزوايا وأيقونات موحّدة."
 }
