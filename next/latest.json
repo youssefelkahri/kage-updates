@@ -1,7 +1,7 @@
 {
- "code": 447,
- "name": "3.9.3",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/d1b086d502c246943326454218a85dc02a3ff2c6/next/Kage.apk",
- "sha256": "9be0f53271984a7b7550a69d80b0de2925d28a9c12a5ec21971bed9c226573ab",
- "notes": "تفاصيل العمل بتصميم جديد (التقييمات شارات + كتلة واحدة)، الإعلان على الهاتف الواقف في الرئيسية وصفحة العمل، الفئة العمرية تتبع اتجاه اللغة، شاشة تحميل بشكل واحد، ترجمة إنجليزية وفرنسية أكمل."
+ "code": 448,
+ "name": "3.9.4",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/23910cfc26aea1a1249bce5bddc44f45073b49d6/next/Kage.apk",
+ "sha256": "8e1f09c6128b831bcf8c1aad1a3c4939a2b887a56608a1252a4c431b3476c1ab",
+ "notes": "شاهد معاً بطريقة جديدة: صاحب الغرفة يختار والعمل يُفتح وحده عند من ينضم، وقائمة بمن في الغرفة. مشغّل واحد للهاتف واللوحي والتلفاز. «أنت تشاهد» عند الإيقاف."
 }
