@@ -1,7 +1,7 @@
 {
- "code": 432,
- "name": "3.7.3",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/c2f64a3a81cda80d317397e440657ee28825cb68/next/Kage.apk",
- "sha256": "c2161294b480d9b890767bcc285a21fa559ecf5a47b955a96453832f583b2bb2",
- "notes": "المشغّل في التلفاز: الجودة لا تتغير وحدها، مشغّل واحد فقط، الريموت أولاً، أخف أثناء المشاهدة؛ زر «أرسل تقريراً تقنياً» في الإعدادات › حول."
+ "code": 434,
+ "name": "3.8.0",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/834e45fe01b6cbd8ddfb433853aa150c0c0119d0/next/Kage.apk",
+ "sha256": "17f8e27acbc3a74df4d4df84df023ccb5e358d98f8fe44e474118f8c615759df",
+ "notes": "المشغّل لا يتجمد عند وصول الروابط؛ وضع المشاهدة (لا شيء يعمل بجانب المشغّل)؛ الصورة الكبيرة تعود بعد المشغّل؛ الكتالوج أخف؛ المشغّل يبدأ من موضع التوقف."
 }
