@@ -1,7 +1,7 @@
 {
- "code": 441,
- "name": "3.8.7",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/bd67101782b3a8f4b34bce584a7d506ec7a434bf/next/Kage.apk",
- "sha256": "fae36cdaea70c9d30f73504fc5a37869070690bd9ee0436a7091a88fad10c062",
- "notes": "«المصادر»: اختيار متعدد مع تأكيد وإلغاء، وفحص كل نتيجة (السنة، الحلقات، رقم TMDB)؛ البحث بالإنجليزي أولاً؛ فك الفيديو بالعتاد أولاً؛ ترتيب أذكى للروابط؛ إعلان من YouTube بالاسم."
+ "code": 442,
+ "name": "3.8.8",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b42e00cb61f1214d424edd487495c6411e886288/next/Kage.apk",
+ "sha256": "ba59e7e19a46c2d34f1a8e52684006f1e82c3894290f431bbbab9c65805e9d44",
+ "notes": "البحث يكمل بعد التشغيل مصدراً مصدراً، حذف قرارات الذاكرة، التخزين للبيانات الخلفية، إعادة رسم أقل"
 }
