@@ -1,7 +1,7 @@
 {
- "code": 453,
- "name": "3.9.9",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/4cdc469e56db42294427f1d513dc345c810262ed/next/Kage.apk",
- "sha256": "710485e6f452ec5c64ec509706bbea6343cbb464337afb6960ad8b42dc3c20ed",
- "notes": "تصميم موحّد في كل التطبيق (الهاتف والتلفاز): زر دائري واحد، حبوب وبطاقات وخانات موحّدة، الإعدادات والإضافات أسطر، إشعار واحد داخل التطبيق، ألوان وزوايا وأيقونات موحّدة."
+ "code": 454,
+ "name": "3.9.10",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/e8ec4a9199dd96b90e06ecaec1b9de373ca365f5/next/Kage.apk",
+ "sha256": "a5377635e760c29de18f671f9a5ad6958a26c1e5d2eb75584f5da43aa82c5a7e",
+ "notes": "تقرير التقطّع يقول ماذا كانت الشاشة تفعل ومكان التوقّف · الإعدادات في خمسة أقسام بالأولوية · إعلان الرئيسية ينتظر · التنزيلات داخل المكتبة"
 }
