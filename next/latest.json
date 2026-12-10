@@ -1,7 +1,7 @@
 {
- "code": 438,
- "name": "3.8.4",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2098b4c16cf6402292b5ee9129d00b8f4ab32709/next/Kage.apk",
- "sha256": "1e448b0689c0a9ba8d25360a8d2ace3fbc8a3451125324a23dd313c2373fddc5",
- "notes": "«المصادر» في صفحة عمل الكتالوج: ما وجده كل مصدر، «ليس هذا العمل»، البحث في مصدر والربط يدوياً؛ إعلانات IMDb أولاً؛ تشغيل أسرع: الرابط الأخير للحلقة، وتجاوز الخادم المعطّل."
+ "code": 440,
+ "name": "3.8.6",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b7770836282f46e620d7c99d2c36d249f082eaf9/next/Kage.apk",
+ "sha256": "1cc4f19b1b22d76e842481431cd13bb27248c3a6da2eed7a8f64c45ab5cc7c0b",
+ "notes": "«المصادر» بالصور وبحث في كل المصادر؛ الربط اليدوي لا يعود إلى الصفحة القديمة."
 }
