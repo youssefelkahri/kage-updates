@@ -1,7 +1,7 @@
 {
- "code": 442,
- "name": "3.8.8",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b42e00cb61f1214d424edd487495c6411e886288/next/Kage.apk",
- "sha256": "ba59e7e19a46c2d34f1a8e52684006f1e82c3894290f431bbbab9c65805e9d44",
- "notes": "البحث يكمل بعد التشغيل مصدراً مصدراً، حذف قرارات الذاكرة، التخزين للبيانات الخلفية، إعادة رسم أقل"
+ "code": 443,
+ "name": "3.8.9",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/f85d202d90d56c78d9e3c00e1784eb8e8ded0a68/next/Kage.apk",
+ "sha256": "368df7311307b2dc9bee648bc63e960880d03c62b9048907dc2812334936c05c",
+ "notes": "الإضافات: اكتشف والمثبتة والتحديثات. المصادر: حسب المصدر، وأكثر من عمل لكل مصدر. إصلاح الخروج ونزول الصفوف والإعلان"
 }
