@@ -1,7 +1,7 @@
 {
- "code": 449,
- "name": "3.9.5",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/10d82d8b6311c3d4d032d23751a5498c7070deb9/next/Kage.apk",
- "sha256": "617606d59a56c96df3ee40f60466670aadfb635f132635dcaea7c80081a8fac0",
- "notes": "«ابحث في مصدر» من داخل المشغّل، البحث في التلفاز يبدأ على آخر ما بحثت عنه بدل الخانة، ترجمة شاهد معاً."
+ "code": 450,
+ "name": "3.9.6",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/7af515654e4ba493b4c3d060187286bd52833387/next/Kage.apk",
+ "sha256": "9c23ec34c280d1b51bbd94e17ee58a90f4ff8f227e52c0f4f25d48c7a4324f90",
+ "notes": "إصلاح تجمّد الرئيسية عند فتح التطبيق (ثانية تقريباً على التلفاز)."
 }
