@@ -1,7 +1,7 @@
 {
- "code": 454,
- "name": "3.9.10",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/e8ec4a9199dd96b90e06ecaec1b9de373ca365f5/next/Kage.apk",
- "sha256": "a5377635e760c29de18f671f9a5ad6958a26c1e5d2eb75584f5da43aa82c5a7e",
- "notes": "تقرير التقطّع يقول ماذا كانت الشاشة تفعل ومكان التوقّف · الإعدادات في خمسة أقسام بالأولوية · إعلان الرئيسية ينتظر · التنزيلات داخل المكتبة"
+ "code": 455,
+ "name": "3.9.11",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b01c04f4f8fe452b8dd7d7d1a80d89cd49aa942d/next/Kage.apk",
+ "sha256": "e152e97e15f7ef204a46dd83ae803549f79db47f50329e131bdc3db521f4447f",
+ "notes": "إصلاح انهيار الإعدادات في الهاتف · الصفحة تحت الأخرى لا تُعاد عند فتح صفحة فوقها · البحث في الإضافات لا يزاحم الشاشة في التلفاز"
 }
