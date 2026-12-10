@@ -1,7 +1,7 @@
 {
- "code": 451,
- "name": "3.9.7",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/9c8bc01eb3bb6f6a1b2fa1da82255de642568549/next/Kage.apk",
- "sha256": "caa7e7d7c9b7538015173b6d58a268df194235760b5e5e41768d92589a758193",
- "notes": "مشغّل الهاتف أنظف: 4 أزرار وقائمة «المزيد»، قائمة واحدة في كل الأجهزة، خيارات الترجمة (الإنترنت، الملف، التأخير، الشكل) في التلفاز أيضاً، الفئة العمرية مرة واحدة."
+ "code": 452,
+ "name": "3.9.8",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b5d11a00e08bf411905f1118c081cc44e2f01f2d/next/Kage.apk",
+ "sha256": "d0cc291633044d08c028ee48eb969b18445ba7699807ea2dabc6ef1d862637de",
+ "notes": "مشغّل الهاتف: من البداية والتكبير وشاهد معاً ظاهرة، وحُذفت ملاحظة «توقفتَ عند». توحيد داخلي للألوان والمسافات والخطوط دون تغيير الشكل."
 }
