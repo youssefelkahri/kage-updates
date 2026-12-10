@@ -1,7 +1,7 @@
 {
- "code": 435,
- "name": "3.8.1",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/e70f3a8a682e0ddbe301ba1164ff846e08ee48d4/next/Kage.apk",
- "sha256": "6d476b0a53da4d5c06e164b4ab36edf6d4acf09859ef3266d1f6732f32af61ae",
- "notes": "خلفية صفحة العمل تظهر عند فتح عمل من «أكمل المشاهدة» في وضع الكتالوج."
+ "code": 436,
+ "name": "3.8.2",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/c5bde9b6f5fb89fc3144f76c12b24aee9d766f36/next/Kage.apk",
+ "sha256": "4dbce9b288f87bd6aee9f9949aa91f1a0fe311ba76b86c8abc0afff746ec9565",
+ "notes": "إعدادات مرتبة: نفس الأقسام في الهاتف والتلفاز؛ «شاهد معاً» عادت للهاتف؛ حُذف مؤقت النوم ومطابقة الإطارات وقفل التطبيق؛ أدوات بناء أحدث."
 }
