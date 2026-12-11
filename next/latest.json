@@ -1,7 +1,7 @@
 {
- "code": 456,
- "name": "3.9.12",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/a03d66d4bd94bae7b69c2a63c6c8050043b0b853/next/Kage.apk",
- "sha256": "6a173b7a353cb31955f50674b8bbb68be2f7a3810bd67885d0b6abbfa7f56515",
- "notes": "التلفاز: لا تتغير الخلفية والزر مضغوط · الصفوف التالية تُجهّز مسبقاً · أسماء الأزرار بلغة التطبيق لقارئ الشاشة"
+ "code": 457,
+ "name": "3.9.13",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/e1f45019354539063ee9bc79616840539d372dae/next/Kage.apk",
+ "sha256": "eddee6233269e458e6e9beb21c6d3ca425ad6877b192e7977136994e74b48f5e",
+ "notes": "التلفاز: الضغط المتواصل على الريموت لا يغيّر الخلفية ولا يُداخل الصفوف"
 }
