@@ -1,7 +1,7 @@
 {
- "code": 462,
- "name": "3.0.2",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/18a4fffd0a1ad0af610d9a4975acaf91879b8f69/next/Kage.apk",
- "sha256": "a2b82f665201fca635779181e13f4e1c92e9fe2cb0b6fc01676520ed48b99464",
- "notes": "الصفوف في الرئيسية كما كانت قبل 3.0.0 (التحديد لا يضيع) بلا انزلاق · ▶ يجد الروابط وحده · متجر الإضافات لا ينهار"
+ "code": 464,
+ "name": "3.0.4",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/85c85ea82308d2813cb24e88f2ce40ec6612bb32/next/Kage.apk",
+ "sha256": "314a521c20f7982198c66c060ceb7c8d36a7c9959dcf8a3cf0e02ada305bd7ba",
+ "notes": "الروابط أسرع: كل مصدر يفتح صفحته فور أن يجد بحثه العمل · الربط المبكر · فتح صفحتين معاً"
 }
