@@ -1,8 +1,8 @@
 {
-  "code": 459,
-  "name": "3.0.0",
+  "code": 461,
+  "name": "3.0.1",
   "url": "https:\/\/github.com\/youssefelkahri\/kage-updates\/raw\/main\/media\/KageMedia.apk",
-  "sha256": "9ff4a58a44152ec244b4b85b7055ef6607680a3bb8b2609dd4aa8aebffd4677f",
-  "notes": "",
-  "at": 1796981334423
+  "sha256": "46a8b510fb073ebebba4a22705968ef6ae876163addfb23a785397e56178ed15",
+  "notes": "متجر الإضافات لا ينهار · ▶ في وضع الكتالوج يجد الروابط وحده دون ربط يدوي · التحديد لا يضيع عند النزول بين صفوف الرئيسية",
+  "at": 1796991177351
 }
