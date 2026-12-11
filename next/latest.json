@@ -1,7 +1,7 @@
 {
- "code": 467,
- "name": "3.0.7",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/67a2242c1849b557035ae16b769046a1a92059ed/next/Kage.apk",
- "sha256": "49f61cd1d9ba900c501ec70fb8a2e4543031c0d908f6ffa568b4d859c30b4b16",
- "notes": "نزول صف واحد بحركة متصلة (لا ينزل صفاً ثانياً) · لا إعلان في رئيسية الهاتف · الروابط أسرع"
+ "code": 468,
+ "name": "3.0.8",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/05f9910184a442222d61b530366748adf577b2df/next/Kage.apk",
+ "sha256": "df49b9a8fa8cee7fcfe9a58f7b75bb7f002b17f25c657409bd5906754391db07",
+ "notes": "العمل العربي يُبحث عنه بالعربي فقط وغيره بالإنجليزي · الربط اليدوي يُطبَّق عند ▶ · نزول صف واحد بحركة متصلة"
 }
