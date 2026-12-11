@@ -1,7 +1,7 @@
 {
- "code": 457,
- "name": "3.9.13",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/e1f45019354539063ee9bc79616840539d372dae/next/Kage.apk",
- "sha256": "eddee6233269e458e6e9beb21c6d3ca425ad6877b192e7977136994e74b48f5e",
- "notes": "التلفاز: الضغط المتواصل على الريموت لا يغيّر الخلفية ولا يُداخل الصفوف"
+ "code": 458,
+ "name": "3.9.14",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/09e9f754f85ec2983141660129a2c0848f0c873b/next/Kage.apk",
+ "sha256": "b2e9a72556389e85003d1086e78e6cbb9f3c6af1c23e1e2c5cf38be5685e6833",
+ "notes": "التلفاز: الصف الذي تغادره يختفي والجديد وحده ينزلق — لا صفّان معاً"
 }
