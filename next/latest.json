@@ -1,7 +1,7 @@
 {
- "code": 469,
- "name": "3.0.9",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/1aac1840679872184c713e000425498c3c1100c8/next/Kage.apk",
- "sha256": "3af98d1e7703ff5911a08cbeeaa97eb0bc5101a8fc77b2d8d0c29a560a50dc66",
- "notes": "بحث التلفاز يسأل كل المصادر · الصفحات الفارغة والإخفاقات لا تُحفظ · تنبيه إن كانت ساعة الجهاز خاطئة · تظليل أغمق عند الإيقاف"
+ "code": 470,
+ "name": "3.0.10",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/ccc3e7e78f035c51b893bb16e45b8d7273a2ecd7/next/Kage.apk",
+ "sha256": "d5679edbdb2a115105df4a2b0aac7e96bba84ece96f897471c646d7eba098d76",
+ "notes": "إعداد جديد «إخفاء محتوى +18» (مفعّل افتراضياً، يُطلب رمز الوالدين لإيقافه) · يخفي المصادر والأعمال الموسومة +18"
 }
