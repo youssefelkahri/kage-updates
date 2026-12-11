@@ -1,7 +1,7 @@
 {
- "code": 468,
- "name": "3.0.8",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/05f9910184a442222d61b530366748adf577b2df/next/Kage.apk",
- "sha256": "df49b9a8fa8cee7fcfe9a58f7b75bb7f002b17f25c657409bd5906754391db07",
- "notes": "العمل العربي يُبحث عنه بالعربي فقط وغيره بالإنجليزي · الربط اليدوي يُطبَّق عند ▶ · نزول صف واحد بحركة متصلة"
+ "code": 469,
+ "name": "3.0.9",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/1aac1840679872184c713e000425498c3c1100c8/next/Kage.apk",
+ "sha256": "3af98d1e7703ff5911a08cbeeaa97eb0bc5101a8fc77b2d8d0c29a560a50dc66",
+ "notes": "بحث التلفاز يسأل كل المصادر · الصفحات الفارغة والإخفاقات لا تُحفظ · تنبيه إن كانت ساعة الجهاز خاطئة · تظليل أغمق عند الإيقاف"
 }
