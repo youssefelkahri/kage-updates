@@ -1,7 +1,8 @@
 {
- "code": 340,
- "name": "2.1.5",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/main/media/KageMedia.apk",
- "sha256": "e1da0a679a1841c572deccaa84340054066dac69ddd004f6993b0e65263daf1a",
- "notes": "قصص MovieBox وأسماؤه بلغة التطبيق"
+  "code": 459,
+  "name": "3.0.0",
+  "url": "https:\/\/github.com\/youssefelkahri\/kage-updates\/raw\/main\/media\/KageMedia.apk",
+  "sha256": "9ff4a58a44152ec244b4b85b7055ef6607680a3bb8b2609dd4aa8aebffd4677f",
+  "notes": "",
+  "at": 1796981334423
 }
