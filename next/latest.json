@@ -1,7 +1,7 @@
 {
- "code": 458,
- "name": "3.9.14",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/09e9f754f85ec2983141660129a2c0848f0c873b/next/Kage.apk",
- "sha256": "b2e9a72556389e85003d1086e78e6cbb9f3c6af1c23e1e2c5cf38be5685e6833",
- "notes": "التلفاز: الصف الذي تغادره يختفي والجديد وحده ينزلق — لا صفّان معاً"
+ "code": 460,
+ "name": "3.0.0",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/769c4f4d1d05b3104c1afff54e7c148af1fac980/next/Kage.apk",
+ "sha256": "53f5ba502d69e315e85625fef64ade881abf622db79c35df5a664dc757abf308",
+ "notes": "صفحة الخروج كما كانت · الأسئلة بطاقة في الوسط · رسائل أندرويد · أزرار الإعدادات شرائح في التلفاز · الصفوف تتبدل بلا انزلاق · التطبيق يخفّ في الخلفية"
 }
