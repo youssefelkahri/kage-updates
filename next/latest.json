@@ -1,7 +1,7 @@
 {
- "code": 460,
- "name": "3.0.0",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/769c4f4d1d05b3104c1afff54e7c148af1fac980/next/Kage.apk",
- "sha256": "53f5ba502d69e315e85625fef64ade881abf622db79c35df5a664dc757abf308",
- "notes": "صفحة الخروج كما كانت · الأسئلة بطاقة في الوسط · رسائل أندرويد · أزرار الإعدادات شرائح في التلفاز · الصفوف تتبدل بلا انزلاق · التطبيق يخفّ في الخلفية"
+ "code": 461,
+ "name": "3.0.1",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/7aec3d4c99d0d5063483f46d4328afcdef34c82c/next/Kage.apk",
+ "sha256": "e8dc7dda24752648469e9711a1777518fb05c10c0c1f7400b9aedee4fb79b473",
+ "notes": "متجر الإضافات لا ينهار · ▶ في وضع الكتالوج يجد الروابط وحده دون ربط يدوي · التحديد لا يضيع عند النزول بين صفوف الرئيسية"
 }
