@@ -1,7 +1,7 @@
 {
- "code": 466,
- "name": "3.0.6",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/be03ba1712a4d86d9e6a9fc250fff611c28aaf22/next/Kage.apk",
- "sha256": "2e019e2140f288b9d75aa00015d7b7953bd34bc3e9bb682613218681726bc9ae",
- "notes": "ضغطة ↓ واحدة = صف واحد (التكرار الأول للريموت لا يحرك صفاً ثانياً) · لا إعلان في رئيسية الهاتف · الروابط أسرع"
+ "code": 467,
+ "name": "3.0.7",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/67a2242c1849b557035ae16b769046a1a92059ed/next/Kage.apk",
+ "sha256": "49f61cd1d9ba900c501ec70fb8a2e4543031c0d908f6ffa568b4d859c30b4b16",
+ "notes": "نزول صف واحد بحركة متصلة (لا ينزل صفاً ثانياً) · لا إعلان في رئيسية الهاتف · الروابط أسرع"
 }
