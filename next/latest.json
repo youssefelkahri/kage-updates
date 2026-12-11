@@ -1,7 +1,7 @@
 {
- "code": 464,
- "name": "3.0.4",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/85c85ea82308d2813cb24e88f2ce40ec6612bb32/next/Kage.apk",
- "sha256": "314a521c20f7982198c66c060ceb7c8d36a7c9959dcf8a3cf0e02ada305bd7ba",
- "notes": "الروابط أسرع: كل مصدر يفتح صفحته فور أن يجد بحثه العمل · الربط المبكر · فتح صفحتين معاً"
+ "code": 465,
+ "name": "3.0.5",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/9af977e69927c52458627739426aca3e92bc9eb1/next/Kage.apk",
+ "sha256": "b82551e2b904fbdab984d823a977f330335b936590ce8eb84d82374929bf54ca",
+ "notes": "ضغطة ↓ واحدة = صف واحد (لا يجري التحديد وحده) · لا إعلان في رئيسية الهاتف · الروابط أسرع"
 }
