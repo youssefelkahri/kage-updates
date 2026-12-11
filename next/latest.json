@@ -1,7 +1,7 @@
 {
- "code": 461,
- "name": "3.0.1",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/7aec3d4c99d0d5063483f46d4328afcdef34c82c/next/Kage.apk",
- "sha256": "e8dc7dda24752648469e9711a1777518fb05c10c0c1f7400b9aedee4fb79b473",
- "notes": "متجر الإضافات لا ينهار · ▶ في وضع الكتالوج يجد الروابط وحده دون ربط يدوي · التحديد لا يضيع عند النزول بين صفوف الرئيسية"
+ "code": 462,
+ "name": "3.0.2",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/18a4fffd0a1ad0af610d9a4975acaf91879b8f69/next/Kage.apk",
+ "sha256": "a2b82f665201fca635779181e13f4e1c92e9fe2cb0b6fc01676520ed48b99464",
+ "notes": "الصفوف في الرئيسية كما كانت قبل 3.0.0 (التحديد لا يضيع) بلا انزلاق · ▶ يجد الروابط وحده · متجر الإضافات لا ينهار"
 }
