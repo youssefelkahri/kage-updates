@@ -1,7 +1,7 @@
 {
- "code": 455,
- "name": "3.9.11",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b01c04f4f8fe452b8dd7d7d1a80d89cd49aa942d/next/Kage.apk",
- "sha256": "e152e97e15f7ef204a46dd83ae803549f79db47f50329e131bdc3db521f4447f",
- "notes": "إصلاح انهيار الإعدادات في الهاتف · الصفحة تحت الأخرى لا تُعاد عند فتح صفحة فوقها · البحث في الإضافات لا يزاحم الشاشة في التلفاز"
+ "code": 456,
+ "name": "3.9.12",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/a03d66d4bd94bae7b69c2a63c6c8050043b0b853/next/Kage.apk",
+ "sha256": "6a173b7a353cb31955f50674b8bbb68be2f7a3810bd67885d0b6abbfa7f56515",
+ "notes": "التلفاز: لا تتغير الخلفية والزر مضغوط · الصفوف التالية تُجهّز مسبقاً · أسماء الأزرار بلغة التطبيق لقارئ الشاشة"
 }
