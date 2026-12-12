@@ -1,7 +1,1 @@
-{
- "code": 470,
- "name": "3.0.10",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/ccc3e7e78f035c51b893bb16e45b8d7273a2ecd7/next/Kage.apk",
- "sha256": "d5679edbdb2a115105df4a2b0aac7e96bba84ece96f897471c646d7eba098d76",
- "notes": "إعداد جديد «إخفاء محتوى +18» (مفعّل افتراضياً، يُطلب رمز الوالدين لإيقافه) · يخفي المصادر والأعمال الموسومة +18"
-}
+{"code":471,"name":"3.0.11","url":"https://raw.githubusercontent.com/youssefelkahri/kage-updates/fb8cddcf746d768d33562a6c4aa7235b25cf9e3e/next/Kage.apk","sha256":"e292c1b43495859642df774458bc5d1b98f3f6ee218153a7ceb9c868c9830001","notes":"الترجمة تُضاف وتُختار وتُؤخَّر بلا إعادة تحميل الفيديو · قفز أسرع في المسافات الكبيرة · إصلاح تجمّد بدء التشغيل"}
