@@ -1,7 +1,7 @@
 {
- "code": 504,
- "name": "3.0.44",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/9d5b3b5f37832cf44391f5372d78686b801a6593/next/Kage.apk",
- "sha256": "9b6188205486b1fb6edd5968969185d8000a2e80b60edb8e5f8c956657ccd4da",
- "notes": "بحث MovieBox يعرض النتائج (كانت عناوينها العربية تُخفى) · حركة صورة البطاقة: تكبير خفيف ثم استقرار · تخفيف التسخين والصور على التلفاز"
+ "code": 507,
+ "name": "3.0.47",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/cae79a40993e30fa46397c53afdc9e8d74488a0b/next/Kage.apk",
+ "sha256": "d8c7870a81048e548ae76fee5623351694ad2091be6abe9106bb6afb75cd9873",
+ "notes": "بحث المصادر: تظهر مواسم المسلسل كلها (مثل The Walking Dead) وكل ما يعيده المصدر، ويُخفى فقط ما لا يشترك مع الاسم في أي كلمة."
 }
