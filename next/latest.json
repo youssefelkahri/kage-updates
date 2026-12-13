@@ -1,7 +1,7 @@
 {
- "code": 507,
- "name": "3.0.47",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/cae79a40993e30fa46397c53afdc9e8d74488a0b/next/Kage.apk",
- "sha256": "d8c7870a81048e548ae76fee5623351694ad2091be6abe9106bb6afb75cd9873",
- "notes": "بحث المصادر: تظهر مواسم المسلسل كلها (مثل The Walking Dead) وكل ما يعيده المصدر، ويُخفى فقط ما لا يشترك مع الاسم في أي كلمة."
+  "code": 508,
+  "name": "3.0.48",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/def5ed8877513261beda5acb3a90ea6f71b8ecbc/next/Kage.apk",
+  "sha256": "058c7172f2afa6c9a054bc46ffa6a4012b44607df0acd633c426777e7fd30cbc",
+  "notes": "إرسال قوائم البث المباشر من الهاتف إلى التلفاز بزر، وقوائم البث صارت ضمن المزامنة."
 }
