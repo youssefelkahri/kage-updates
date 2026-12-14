@@ -1,7 +1,7 @@
 {
-  "code": 516,
-  "name": "3.0.56",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/f8b52b30db2582f980a58fb6b290e9971148046f/next/Kage.apk",
-  "sha256": "967ee1734ad885425593a5b6a6b53b4b283f2c2dae2e07a34a742fcccbf128f5",
-  "notes": "• عودة تصميم رئيسية التلفاز كما كان (بطاقات 180، زر «شاهد»، الأزرار الدائرية)\n• الوضع العادي: الصورة العريضة تصل أسرع وبتبديل واحد، وتُجلب صورتا البطاقتين التاليتين مسبقًا\n• يبقى كل ما في 3.0.55: الأمان وإصلاح انتظار Cloudflare والتنظيف"
+  "code": 519,
+  "name": "3.0.59",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b464749bf2870a9ad5d096ecdd1f8d8cdcb76175/next/Kage.apk",
+  "sha256": "3b3ec51a177eb18505e8d2fae75312b6c9d32945823937783823391c0e66163a",
+  "notes": "بحث المصادر يعرض النتائج كما يعيدها المصدر (مثل CloudStream)، والمواسم تظهر في المشغل لأعمال المصادر."
 }
