@@ -1,7 +1,7 @@
 {
- "code": 521,
- "name": "3.0.61",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/3f296002a10104ef7e71e246e98b1d6d20a6f3d3/next/Kage.apk",
- "sha256": "596adc9134b9add2e970497e9c576fd7711606f0e169fa5a59e5753c260a42ee",
- "notes": "ثيم «زجاجي» للهاتف والتابلت (فاتح وغامق) · إعداد «شريط القائمة»: كما هو أو عائم"
+ "code": 522,
+ "name": "3.0.62",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/51b81d161b5b3bcb962c8903bba517344a5997c7/next/Kage.apk",
+ "sha256": "c50b32fce4e0d8958ff020ac6ede4ebd937cdfc8a053d9b0b7df824b4e5feea0",
+ "notes": "الثيم الزجاجي على التلفاز أيضاً (تجربة)"
 }
