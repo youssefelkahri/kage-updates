@@ -1,7 +1,7 @@
 {
-  "code": 519,
-  "name": "3.0.59",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b464749bf2870a9ad5d096ecdd1f8d8cdcb76175/next/Kage.apk",
-  "sha256": "3b3ec51a177eb18505e8d2fae75312b6c9d32945823937783823391c0e66163a",
-  "notes": "بحث المصادر يعرض النتائج كما يعيدها المصدر (مثل CloudStream)، والمواسم تظهر في المشغل لأعمال المصادر."
+  "code": 520,
+  "name": "3.0.60",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2bdab27621057608c2a734eeed82543d2b5118bf/next/Kage.apk",
+  "sha256": "8b8b1fca572984298db8c7b3c8aa907771b1a67a7a7356020136f88a592c1d02",
+  "notes": "التحديد يبقى على «هل لا زلت تتابع»، صور الرئيسية في التلفاز لا تبقى فارغة، والمصدر المتوقف عند الفتح: انتقال لآخر مصدر يعمل + زرّا المصادر وإعادة المحاولة."
 }
