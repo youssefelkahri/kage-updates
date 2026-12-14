@@ -1,8 +1,8 @@
 {
-  "code": 516,
-  "name": "3.0.56",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/10c2b4f684109251e6e5d2f1f1df7ee6e33f04c0/media/KageMedia.apk",
-  "sha256": "c8832ce10f064ff389e15899f502fbde3321b8c4dc6b4ea21f89c9c9b31023a8",
-  "notes": "تحديث كبير: كل تحسينات Kage حتى 3.0.56 (التلفاز، المصادر، الأداء، الأمان، قوائم البث المباشر).",
-  "at": 1797001644000
+ "code": 524,
+ "name": "3.0.64",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/005d09189bf315b2b9ec6bbd9184d9777a366040/media/KageMedia.apk",
+ "sha256": "59a5e7470fb5c2745a1baa7a89c42841f1d6685e880f6f07e62a32bb1956066d",
+ "notes": "ثيم «زجاجي» للهاتف والتابلت والتلفاز (فاتح وغامق) · شريط القائمة العائم (إعداد في المظهر) · حجم أخف (من 31 إلى 23 ميغابايت)",
+ "at": 1797283311910
 }
