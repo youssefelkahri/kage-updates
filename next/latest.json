@@ -1,7 +1,7 @@
 {
-  "code": 508,
-  "name": "3.0.48",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/def5ed8877513261beda5acb3a90ea6f71b8ecbc/next/Kage.apk",
-  "sha256": "058c7172f2afa6c9a054bc46ffa6a4012b44607df0acd633c426777e7fd30cbc",
-  "notes": "إرسال قوائم البث المباشر من الهاتف إلى التلفاز بزر، وقوائم البث صارت ضمن المزامنة."
+ "code": 509,
+ "name": "3.0.49",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/5648879acba21f1c997c6792d0cfd2c0d59cf8c3/next/Kage.apk",
+ "sha256": "266fd0593ac33bfe6354be717052a1b175bf90c4c3886de724e7804758084ac6",
+ "notes": "مصدر فاصل: كان لا يجد أي سيرفر، أُصلح سببه في التطبيق · مصادر Cloudflare: التطبيق يستعمل تصريحه عندما يُرفض تصريح الإضافة · المتصفح الاحتياطي يعمل داخل الشاشة · التلفاز: صفحة خفية واحدة في المرة، ولا تبدأ أثناء إقلاع الفيديو، والبحث 3 مصادر في المرة · حذف إضافة باليد يحذف بياناتها المحفوظة."
 }
