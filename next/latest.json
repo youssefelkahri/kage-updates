@@ -1,7 +1,7 @@
 {
-  "code": 520,
-  "name": "3.0.60",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2bdab27621057608c2a734eeed82543d2b5118bf/next/Kage.apk",
-  "sha256": "8b8b1fca572984298db8c7b3c8aa907771b1a67a7a7356020136f88a592c1d02",
-  "notes": "التحديد يبقى على «هل لا زلت تتابع»، صور الرئيسية في التلفاز لا تبقى فارغة، والمصدر المتوقف عند الفتح: انتقال لآخر مصدر يعمل + زرّا المصادر وإعادة المحاولة."
+ "code": 521,
+ "name": "3.0.61",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/3f296002a10104ef7e71e246e98b1d6d20a6f3d3/next/Kage.apk",
+ "sha256": "596adc9134b9add2e970497e9c576fd7711606f0e169fa5a59e5753c260a42ee",
+ "notes": "ثيم «زجاجي» للهاتف والتابلت (فاتح وغامق) · إعداد «شريط القائمة»: كما هو أو عائم"
 }
