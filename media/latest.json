@@ -1,8 +1,8 @@
 {
-  "code": 468,
-  "name": "3.0.8",
-  "url": "https:\/\/github.com\/youssefelkahri\/kage-updates\/raw\/main\/media\/KageMedia.apk",
-  "sha256": "a575113c8d3a29c90f759c13c2449f034be0d5f89d31749e63c853b0e81db29c",
-  "notes": "العمل العربي يُبحث عنه بالعربي فقط وغيره بالإنجليزي · الربط اليدوي يُطبَّق عند ▶ · نزول صف واحد بحركة متصلة · الروابط أسرع",
+  "code": 516,
+  "name": "3.0.56",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/10c2b4f684109251e6e5d2f1f1df7ee6e33f04c0/media/KageMedia.apk",
+  "sha256": "c8832ce10f064ff389e15899f502fbde3321b8c4dc6b4ea21f89c9c9b31023a8",
+  "notes": "تحديث كبير: كل تحسينات Kage حتى 3.0.56 (التلفاز، المصادر، الأداء، الأمان، قوائم البث المباشر).",
   "at": 1797001644000
 }
