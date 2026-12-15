@@ -1,8 +1,8 @@
 {
- "code": 524,
- "name": "3.0.64",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/005d09189bf315b2b9ec6bbd9184d9777a366040/media/KageMedia.apk",
- "sha256": "59a5e7470fb5c2745a1baa7a89c42841f1d6685e880f6f07e62a32bb1956066d",
- "notes": "ثيم «زجاجي» للهاتف والتابلت والتلفاز (فاتح وغامق) · شريط القائمة العائم (إعداد في المظهر) · حجم أخف (من 31 إلى 23 ميغابايت)",
- "at": 1797283311910
+ "code": 528,
+ "name": "3.0.68",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/c35b0938acaf0b11cea88b2f1d4ab72aec37166d/media/KageMedia.apk",
+ "sha256": "005e203bed16008b01355f7f59b099b71f457f3aa20141c7802d15679cfbbde2",
+ "notes": "إعدادات الإضافة نفسها (مثل ShowBox) تعمل الآن، ونوافذ الإضافات (تبرّع/إعلان) تُحفظ بدل أن تُحذف وتظهر من «نوافذ الإضافة» في ورقة المصدر. ويضم تغييرات 3.0.65 إلى 3.0.67.",
+ "at": 1797299560000
 }
