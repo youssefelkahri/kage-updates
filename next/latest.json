@@ -1,7 +1,7 @@
 {
- "code": 528,
- "name": "3.0.68",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/7d89cc87838c245fc34ca34c3b5667951de6c92f/next/Kage.apk",
- "sha256": "66983116f2a88eedb0c5924b41f28921bc2360e70196c6e0f1f2a67f792938b6",
- "notes": "إعدادات الإضافة نفسها (مثل ShowBox) تعمل الآن، ونوافذ الإضافات (تبرّع/إعلان) تُحفظ بدل أن تُحذف وتظهر من «نوافذ الإضافة» في ورقة المصدر. ويضم تغييرات 3.0.63 إلى 3.0.67."
+ "code": 529,
+ "name": "3.0.69",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/10aee0680c5819eb2368974921f219c1315e7a18/next/Kage.apk",
+ "sha256": "2fcfc0ceb2ebf8c9897aa36fc69eed37a4e25a92a617d1cb1d4078b6fb47ba66",
+ "notes": "«أكمل المشاهدة» لأعمال المصادر يعرض البوستر بدل البطاقة الفارغة، والبحث عن الشاشات في «أرسل إلى شاشة» أصبح أسرع وأوثق. وللتلفاز: ملف Baseline Profile أوسع، والبحث في كل المصادر يعرض النتائج دفعات فيخفّ حمل المعالج."
 }
