@@ -1,7 +1,7 @@
 {
- "code": 522,
- "name": "3.0.62",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/51b81d161b5b3bcb962c8903bba517344a5997c7/next/Kage.apk",
- "sha256": "c50b32fce4e0d8958ff020ac6ede4ebd937cdfc8a053d9b0b7df824b4e5feea0",
- "notes": "الثيم الزجاجي على التلفاز أيضاً (تجربة)"
+ "code": 528,
+ "name": "3.0.68",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/7d89cc87838c245fc34ca34c3b5667951de6c92f/next/Kage.apk",
+ "sha256": "66983116f2a88eedb0c5924b41f28921bc2360e70196c6e0f1f2a67f792938b6",
+ "notes": "إعدادات الإضافة نفسها (مثل ShowBox) تعمل الآن، ونوافذ الإضافات (تبرّع/إعلان) تُحفظ بدل أن تُحذف وتظهر من «نوافذ الإضافة» في ورقة المصدر. ويضم تغييرات 3.0.63 إلى 3.0.67."
 }
