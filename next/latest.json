@@ -1,7 +1,1 @@
-{
- "code": 532,
- "name": "3.0.72",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/39671c2673c05b6b041419d4eaa6502a85818f55/next/Kage.apk",
- "sha256": "d785e28379893fbc2adf82bcce61d53d32fe2bf7fc152e8f7fc63aea13246b3e",
- "notes": "النسخ الاحتياطي في التلفاز يعمل بنفسه (حفظ واسترجاع). المشغّل: تغذية المفكّك غير متزامنة لتقليل التقطّع، ويُرفض الرابط الأقصر بكثير من طول العمل (مقطع دعائي) ويُشغَّل التالي. خيار جديد «إخفاء الحلقات غير المشاهدة» في الإعدادات."
-}
+{"code":534,"name":"3.0.74","url":"https://raw.githubusercontent.com/youssefelkahri/kage-updates/e546f343074f1de85a820401168c40a1c2efb1bf/next/Kage.apk","sha256":"a30d9d4ed336781f74ff35d98772f4670b5fbcbe8b29e226abf18beda8789db9","notes":"حركات جديدة في المكتبة والتنزيلات والإعدادات، وقائمة المشغّل تحدد البث المشغَّل، وأداء أخف مع الريموت."}
