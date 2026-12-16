@@ -1,7 +1,7 @@
 {
- "code": 530,
- "name": "3.0.70",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/a4602a4a8aa2580999534cff62274f603c86b0c6/next/Kage.apk",
- "sha256": "5b874e068dbef43ab6136766b18a3ce03c690c9dd53b45b6a3940b64c320f3cf",
- "notes": "للتلفاز: صور البطاقات تظهر أسرع (فك الصور بثلاثة أرباع أنوية المعالج وكاش صور أكبر في الذاكرة)."
+ "code": 531,
+ "name": "3.0.71",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/b080e7baeaad7aab5a5c2ef2cefa707d7cdd67da/next/Kage.apk",
+ "sha256": "e296b723259096374bdb70e5e1a124c346135d9d6b0f066d639e696d830b996a",
+ "notes": "«تغيير المصدر»: يبحث في 10 مصادر فقط (مصدران في كل مرة) والباقي بضغطة «ابحث في مصادر أخرى». إصلاح تجمّد الرئيسية عند تخفيف الذاكرة. خروج الصفحة يوقف البحث ويغلق الصفحات الخفية. تتبع الذاكرة لكل مصدر في السجل."
 }
