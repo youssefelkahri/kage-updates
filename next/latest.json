@@ -1,1 +1,7 @@
-{"code": 539, "name": "3.0.79", "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/01e3f153eb8cbd4e8e9b4237c4ac7b0f23c25909/next/Kage.apk", "sha256": "579fbf9ef29758bbb6a5286c3a933bf6eaa9a28e1cda71db5d4456e2e3af8a39", "notes": "«تشغيل» في قائمة البطاقة يشغّل مباشرة، الربط يبحث بالاسم الأصلي بالإنجليزية أولاً، شاشة الفتح تملأ من الصفر على الشعار وباتجاه الاسم، بطاقات التقييم موحّدة ومتوسّطة، عكس الصور الواسعة لتصير الوجوه بعيداً عن النص، وAmbient بتخطيط متوسّط."}
+{
+ "code": 542,
+ "name": "3.0.82",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/9dc89f97b6ba516fa4ddbd96dbc590453368daed/next/Kage.apk",
+ "sha256": "046cda8c9888c0febfdf17b174bbda42f19005f9ff6060d576687ee8ba208953",
+ "notes": "قلب الصور على التلفاز، ملء الشعار باتجاه ثابت، حركة الهاتف (ظهور النصوص سطرًا سطرًا، القوائم، البطاقات)، إصلاح اتجاه السلايدر في RTL، وتغيير الثيم لا يُخرجك من الصفحة"
+}
