@@ -1,8 +1,8 @@
 {
- "code": 528,
- "name": "3.0.68",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/c35b0938acaf0b11cea88b2f1d4ab72aec37166d/media/KageMedia.apk",
- "sha256": "005e203bed16008b01355f7f59b099b71f457f3aa20141c7802d15679cfbbde2",
- "notes": "إعدادات الإضافة نفسها (مثل ShowBox) تعمل الآن، ونوافذ الإضافات (تبرّع/إعلان) تُحفظ بدل أن تُحذف وتظهر من «نوافذ الإضافة» في ورقة المصدر. ويضم تغييرات 3.0.65 إلى 3.0.67.",
- "at": 1797299560000
+  "code": 555,
+  "name": "3.0.95",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/231475adfc4fcfda720541a885555caf6d29dbc2/media/KageMedia.apk",
+  "sha256": "5913775d69f75da7f515b9bc1455b17cfb0e850ebeeb77c92633fabcab67b61f",
+  "notes": "التحكم صار منفصلاً لكل تطبيق، وإصلاحات عامة.",
+  "at": 1797636419164
 }

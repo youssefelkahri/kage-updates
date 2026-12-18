@@ -1,7 +1,8 @@
 {
- "code": 543,
- "name": "3.0.83",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/492cf9056d80c4d9d0b8f23b320a835a6528a7cd/next/Kage.apk",
- "sha256": "af49240e8eda7a14d3b1f90210abac84a8e4826b1fd8c3b6cc86107bc7ae1e7f",
- "notes": "قلب خلفية الرئيسية في التلفاز، والربط: elCinema يكمّل TMDB فقط حين لا يجد العمل"
+  "code": 555,
+  "name": "3.0.95",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/231475adfc4fcfda720541a885555caf6d29dbc2/next/Kage.apk",
+  "sha256": "c4c86b986ed99149b47404df2bde721ef6e6dedaefd90150d5484d8cb1ea3f02",
+  "notes": "التحكم صار منفصلاً لكل تطبيق، وإصلاحات عامة.",
+  "at": 1797636419132
 }
