@@ -264,9 +264,10 @@
   "codes": {
     "00913f84eaaec056787a7be8ae11237ce034d0ef812f17a36fcab5173dd7afb6": {
       "name": "ana",
-      "max": 5,
+      "max": 4,
       "blocked": false,
       "created": 1796990159209,
+      "exp": 1800221106731,
       "devices": {}
     },
     "365da00eec96f77a53d0dbef7c2748da20f8ba6d3feafa19c6db88ee9ba4e0bc": {
