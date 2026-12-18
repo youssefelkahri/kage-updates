@@ -256,7 +256,7 @@
     }
   },
   "disabled": false,
-  "requireCode": false,
+  "requireCode": true,
   "message": "",
   "minCode": 160,
   "graceDays": 3,
