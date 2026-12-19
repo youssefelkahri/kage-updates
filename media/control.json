@@ -255,6 +255,9 @@
     "pub": {
       "media": 555,
       "next": 555
+    },
+    "addr": {
+      "ArabSeed": "https:\/\/myseed.sbs"
     }
   },
   "disabled": false,
