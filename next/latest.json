@@ -1,8 +1,8 @@
 {
-  "code": 555,
-  "name": "3.0.95",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/231475adfc4fcfda720541a885555caf6d29dbc2/next/Kage.apk",
-  "sha256": "c4c86b986ed99149b47404df2bde721ef6e6dedaefd90150d5484d8cb1ea3f02",
-  "notes": "التحكم صار منفصلاً لكل تطبيق، وإصلاحات عامة.",
-  "at": 1797636419132
+  "code": 556,
+  "name": "3.0.96",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/16ee58c4046a014fad035f6ab1d3e27488e301cb/next/Kage.apk",
+  "sha256": "756ac135be6e65dcac9f28b4099b0501b23ad27a03814fceb53ffa588aafdf71",
+  "notes": "إصلاح انهيار في بعض الأجهزة عند تغيّر الحجم، وإصلاح ربط Trakt وSimkl، وأسماء أعمال جديدة بلا شعار، وربط يدوي يُظهر الصورة والشعار.",
+  "at": 1797682858998
 }
