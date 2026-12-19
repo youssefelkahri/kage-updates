@@ -257,7 +257,8 @@
       "next": 555
     },
     "addr": {
-      "ArabSeed": "https:\/\/myseed.sbs"
+      "ArabSeed": "https:\/\/myseed.sbs",
+      "عرب سيد": "https:\/\/myseed.sbs"
     }
   },
   "disabled": false,
