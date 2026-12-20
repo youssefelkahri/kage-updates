@@ -265,6 +265,11 @@
       "ArabSeed": "https:\/\/myseed.sbs",
       "عرب سيد": "https:\/\/myseed.sbs",
       "ماي سيد (MySeed)": "https:\/\/myseed.sbs"
+    },
+    "apps": {
+      "next": {
+        "requireCode": true
+      }
     }
   },
   "disabled": false,
