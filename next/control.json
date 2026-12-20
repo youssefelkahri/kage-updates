@@ -279,6 +279,16 @@
         "next"
       ],
       "devices": {}
+    },
+    "1d98e2e57a39810e233d955b44b152d67fd81ad9e31a730ca1f6e00d78d0298b": {
+      "name": "Mtiym",
+      "max": 2,
+      "blocked": false,
+      "created": 1797785761042,
+      "apps": [
+        "next"
+      ],
+      "devices": {}
     }
   }
 }
