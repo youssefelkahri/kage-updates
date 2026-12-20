@@ -299,16 +299,6 @@
         "next"
       ],
       "devices": {}
-    },
-    "5ba89a6acf356bdd83dc5e8a1088e99043aeaf18de997bc311e25b26ec7b6f8b": {
-      "name": "test",
-      "max": 2,
-      "blocked": false,
-      "created": 1797732423222,
-      "apps": [
-        "media"
-      ],
-      "devices": {}
     }
   }
 }
