@@ -280,14 +280,6 @@
   "graceDays": 3,
   "blockedDevices": [],
   "codes": {
-    "00913f84eaaec056787a7be8ae11237ce034d0ef812f17a36fcab5173dd7afb6": {
-      "name": "ana",
-      "max": 4,
-      "blocked": false,
-      "created": 1796990159209,
-      "exp": 1807997106731,
-      "devices": {}
-    },
     "1ec7664c657dd73268ab34648af05609d093f5d7cc45ce15e78c3d304d9fe9ed": {
       "name": "shado",
       "max": 2,
