@@ -269,16 +269,5 @@
   "minCode": 160,
   "graceDays": 3,
   "blockedDevices": [],
-  "codes": {
-    "365da00eec96f77a53d0dbef7c2748da20f8ba6d3feafa19c6db88ee9ba4e0bc": {
-      "name": "Elkahri",
-      "max": 2,
-      "blocked": false,
-      "created": 1797628555136,
-      "apps": [
-        "next"
-      ],
-      "devices": {}
-    }
-  }
+  "codes": {}
 }
