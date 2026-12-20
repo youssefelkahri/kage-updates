@@ -297,6 +297,16 @@
         "next"
       ],
       "devices": {}
+    },
+    "522f7bf2e2e4ca8f67851e0b9d0fc4d9736bc235ead9dcb713a77a958bb53db5": {
+      "name": "she",
+      "max": 2,
+      "blocked": false,
+      "created": 1797732361007,
+      "apps": [
+        "next"
+      ],
+      "devices": {}
     }
   }
 }
