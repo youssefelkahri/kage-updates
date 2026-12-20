@@ -287,6 +287,16 @@
       "created": 1796990159209,
       "exp": 1807997106731,
       "devices": {}
+    },
+    "1ec7664c657dd73268ab34648af05609d093f5d7cc45ce15e78c3d304d9fe9ed": {
+      "name": "shado",
+      "max": 2,
+      "blocked": false,
+      "created": 1797732275488,
+      "apps": [
+        "next"
+      ],
+      "devices": {}
     }
   }
 }
