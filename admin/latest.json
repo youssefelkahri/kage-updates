@@ -1,8 +1,8 @@
 {
-  "code": 555,
-  "name": "3.0.95",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/231475adfc4fcfda720541a885555caf6d29dbc2/admin/KageAdmin.apk",
-  "sha256": "12c72371aac475b75cd0b3b4ee080c7dc3aab1a4d6ca686be01c9ae92f63419d",
-  "notes": "الإصدار 3: اختيار التطبيق، فصل كامل، مختبر المصادر، دعم أفضل للوحي.",
-  "at": 1797636419202
+  "code": 559,
+  "name": "3.0.99",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2eec7d6e15a30974f6ddba4ddf347dc1021afc4e/admin/KageAdmin.apk",
+  "sha256": "5c6b17ee2bffafabcde09a2b6336531874331513e3ced0d9ef2652d0664cdfe0",
+  "notes": "مفتاح التقارير مشترك ولا يُستبدل تلقائياً، وزر «إنشاء مفتاح جديد» بتأكيد.",
+  "at": 1797730042173
 }
