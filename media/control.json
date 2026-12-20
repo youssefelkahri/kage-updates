@@ -270,6 +270,9 @@
       "next": {
         "requireCode": true,
         "minCode": 556
+      },
+      "media": {
+        "minCode": 556
       }
     }
   },
