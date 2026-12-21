@@ -1,8 +1,8 @@
 {
-  "code": 556,
-  "name": "3.0.96",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/1ed4f6f385e64655c73fbd16bdcdb27c2aa103c4/media/KageMedia.apk",
-  "sha256": "b159fb16ad4260e0adaac305e4732d23d3b156abebcf1f169fa8f981cb20a16e",
-  "notes": "إصلاح انهيار في بعض الأجهزة عند تغيّر الحجم، وإصلاح ربط Trakt وSimkl، وأسماء أعمال جديدة بلا شعار، وربط يدوي يُظهر الصورة والشعار.",
-  "at": 1797683438205
+  "code": 574,
+  "name": "3.0.114",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/e3815b67ec360dc85c70d5fd1cbf86a93d254fd1/media/KageMedia.apk",
+  "sha256": "0e69173284c28d508547661a7663fc99e2205138ffc4d3d8890f7b8435a36d21",
+  "notes": "الرجوع من المشغل والقوائم وصفحة العمل يعيدك إلى القسم نفسه، وأقسام المباشر تفتح فورًا بأول التصنيفات، وحافة لوحة القنوات تتلاشى بنعومة، وقوائم بلا شعارات وبأسماء أوضح.",
+  "at": 1797817128167
 }
