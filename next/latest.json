@@ -1,8 +1,8 @@
 {
-  "code": 576,
-  "name": "3.0.116",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/392b2a71b861a2247b7c345ca65e310d6f9221bf/next/Kage.apk",
-  "sha256": "8bc27f400f3ac4860c87bfb8064ec3da22780c486e0f489bf48ec570cdba3e11",
-  "notes": "الريموت يصل إلى أزرار رسالة الخطأ وتخطَّ والتالي في مشغل التلفاز، وقوائم الأفلام والمسلسلات تُحفظ على الجهاز وتفتح فورًا.",
-  "at": 1797820418687
+  "code": 577,
+  "name": "3.0.117",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/6e1539ac80c32fbf3e91e84d35b2599576d46b52/next/Kage.apk",
+  "sha256": "bbba880ae79b7f5c39f835af9437732f1c830b22a5abc92a009d667721779a8d",
+  "notes": "مصدر Xtream له صفحة رئيسية بأفلامه ومسلسلاته، وأسماء مجموعات البث بلا بادئة المصدر، والكيبورد يُغلق عند مغادرة البحث.",
+  "at": 1797822144863
 }
