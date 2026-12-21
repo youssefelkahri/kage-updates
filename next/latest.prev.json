@@ -1,7 +1,7 @@
 {
- "code": 575,
- "name": "3.0.115",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/306072bfce195d85cb4b57ffe2cc961af603de67/next/Kage.apk",
- "sha256": "059b5b56d2db41f3b3ffd097b46304b8edcd0dfddafa2a8754aa2bfe44f76b44",
- "notes": "الكيبورد يُغلق عند مغادرة البحث، وبطاقة القناة (الرقم والبرنامج الحالي والتالي) عند تبديلها بالأسهم، والرجوع من المشغل والقوائم يعيدك إلى القسم نفسه، وأقسام المباشر تفتح أسرع."
+ "code": 576,
+ "name": "3.0.116",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/392b2a71b861a2247b7c345ca65e310d6f9221bf/next/Kage.apk",
+ "sha256": "8bc27f400f3ac4860c87bfb8064ec3da22780c486e0f489bf48ec570cdba3e11",
+ "notes": "الريموت يصل إلى أزرار رسالة الخطأ وتخطَّ والتالي في مشغل التلفاز، وقوائم الأفلام والمسلسلات تُحفظ على الجهاز وتفتح فورًا."
 }
