@@ -1,8 +1,8 @@
 {
-  "code": 580,
-  "name": "3.0.120",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/9d0bd20ecba7a06ff5a07f8dd947a673b5a6565e/next/Kage.apk",
-  "sha256": "c91840226fb78025ee445cbe1944b198ceb3256d679e2f124ec4375b7e0c2063",
-  "notes": "بحث Xtream فوري من القوائم المحفوظة، وصفحة الفيلم بطلب صغير، وبطاقة IPTV تفتح مباشرة بلا بحث بالاسم، وتحضير الروابط يبدأ فور دخول صفحة العمل.",
-  "at": 1797859887341
+  "code": 585,
+  "name": "3.0.125",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/558964cf2011deb9fa496c37a2da91e4cb692a9e/next/Kage.apk",
+  "sha256": "c43534e0ba7f98ace47d7d18465ed9b21214f9eb718d7fcbdd6fcc00fbd299cb",
+  "notes": "تشغيل أسرع: كل المصادر تُسأل معًا ويبدأ بأعلى جودة دون انتظار · تبويب «الروابط» في كل عمل · «الكل» في الرئيسية · Kage4K لتحسين صورة الأنمي · الحلقة التالية تُجهَّز في الخلفية · إيقاف الموسيقى الأخرى وعند سحب السماعة · إشعارات بلا تكرار",
+  "at": 1797874062345
 }
