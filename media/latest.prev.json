@@ -1,8 +1,7 @@
 {
- "code": 528,
- "name": "3.0.68",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/c35b0938acaf0b11cea88b2f1d4ab72aec37166d/media/KageMedia.apk",
- "sha256": "005e203bed16008b01355f7f59b099b71f457f3aa20141c7802d15679cfbbde2",
- "notes": "إعدادات الإضافة نفسها (مثل ShowBox) تعمل الآن، ونوافذ الإضافات (تبرّع/إعلان) تُحفظ بدل أن تُحذف وتظهر من «نوافذ الإضافة» في ورقة المصدر. ويضم تغييرات 3.0.65 إلى 3.0.67.",
- "at": 1797299560000
+ "code": 556,
+ "name": "3.0.96",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/1ed4f6f385e64655c73fbd16bdcdb27c2aa103c4/media/KageMedia.apk",
+ "sha256": "b159fb16ad4260e0adaac305e4732d23d3b156abebcf1f169fa8f981cb20a16e",
+ "notes": "إصلاح انهيار في بعض الأجهزة عند تغيّر الحجم، وإصلاح ربط Trakt وSimkl، وأسماء أعمال جديدة بلا شعار، وربط يدوي يُظهر الصورة والشعار."
 }
