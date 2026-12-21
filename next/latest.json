@@ -1,8 +1,8 @@
 {
-  "code": 585,
-  "name": "3.0.125",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/558964cf2011deb9fa496c37a2da91e4cb692a9e/next/Kage.apk",
-  "sha256": "c43534e0ba7f98ace47d7d18465ed9b21214f9eb718d7fcbdd6fcc00fbd299cb",
-  "notes": "تشغيل أسرع: كل المصادر تُسأل معًا ويبدأ بأعلى جودة دون انتظار · تبويب «الروابط» في كل عمل · «الكل» في الرئيسية · Kage4K لتحسين صورة الأنمي · الحلقة التالية تُجهَّز في الخلفية · إيقاف الموسيقى الأخرى وعند سحب السماعة · إشعارات بلا تكرار",
-  "at": 1797874062345
+  "code": 586,
+  "name": "3.0.126",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/00d8b2d3e1894f5421f9f85e95f36873cedebd7b/next/Kage.apk",
+  "sha256": "711da82aeecb8f9ef967150990127b6868ddbbe60cee0a5cbe702cfd98508ebb",
+  "notes": "إصلاح إغلاق التطبيق لنقص الذاكرة على التلفاز · المصادر تبدأ معًا ما دامت الذاكرة تسمح · واجهة أنعم: اسم العمل يُقاس مرة واحدة · تبويب «الروابط» في كل عمل · تشغيل أسرع بأعلى جودة",
+  "at": 1797891477326
 }
