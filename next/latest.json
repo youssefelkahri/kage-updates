@@ -1,8 +1,8 @@
 {
-  "code": 577,
-  "name": "3.0.117",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/6e1539ac80c32fbf3e91e84d35b2599576d46b52/next/Kage.apk",
-  "sha256": "bbba880ae79b7f5c39f835af9437732f1c830b22a5abc92a009d667721779a8d",
-  "notes": "مصدر Xtream له صفحة رئيسية بأفلامه ومسلسلاته، وأسماء مجموعات البث بلا بادئة المصدر، والكيبورد يُغلق عند مغادرة البحث.",
-  "at": 1797822144863
+  "code": 580,
+  "name": "3.0.120",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/9d0bd20ecba7a06ff5a07f8dd947a673b5a6565e/next/Kage.apk",
+  "sha256": "c91840226fb78025ee445cbe1944b198ceb3256d679e2f124ec4375b7e0c2063",
+  "notes": "بحث Xtream فوري من القوائم المحفوظة، وصفحة الفيلم بطلب صغير، وبطاقة IPTV تفتح مباشرة بلا بحث بالاسم، وتحضير الروابط يبدأ فور دخول صفحة العمل.",
+  "at": 1797859887341
 }
