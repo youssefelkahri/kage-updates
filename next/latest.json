@@ -1,8 +1,8 @@
 {
-  "code": 588,
-  "name": "3.0.128",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/1f8939aa9ceac9af5323cbd68c2fa86b0c20aa6a/next/Kage.apk",
-  "sha256": "041d17aee330f975eff79f6e7be1f5a094b65345ac0c306784270cc13ad82cf4",
-  "notes": "اسم العمل بلا كلمات المواقع (مترجم، مدبلج، مسلسل…) · لا يتكرر الاسم فوق ملصق المصدر في الهيرو",
-  "at": 1797902451614
+  "code": 589,
+  "name": "3.0.129",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/75242806b5a43af556075713ce6d6ddc025b8f4e/next/Kage.apk",
+  "sha256": "532002ac39542c88965a20fa88ab3090db356b419a24fd793c15cd40535d8830",
+  "notes": "إصلاح «بانتظار تأكيد المالك»: رمز التفعيل الصحيح يفتح التطبيق مباشرة",
+  "at": 1797909874225
 }
