@@ -289,13 +289,6 @@
       "media": {
         "minCode": 556
       }
-    },
-    "stage": {
-      "code": 574,
-      "pct": 0,
-      "testers": [
-        "b297f9523fdb"
-      ]
     }
   },
   "disabled": false,
