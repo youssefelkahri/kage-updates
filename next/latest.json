@@ -1,8 +1,8 @@
 {
-  "code": 589,
-  "name": "3.0.129",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/75242806b5a43af556075713ce6d6ddc025b8f4e/next/Kage.apk",
-  "sha256": "532002ac39542c88965a20fa88ab3090db356b419a24fd793c15cd40535d8830",
-  "notes": "إصلاح «بانتظار تأكيد المالك»: رمز التفعيل الصحيح يفتح التطبيق مباشرة",
-  "at": 1797909874225
+  "code": 590,
+  "name": "3.0.130",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/7ceda272fdfa88035701d516ae2ad2cb83657cd6/next/Kage.apk",
+  "sha256": "85d70fed82bdb4033fcbe2d67e85a3715b667f4c0e1bcc58cd2fbc021323fb3a",
+  "notes": "تشغيل أنعم على التلفاز: البحث في المصادر بالترتيب ويتوقف عند مصدرين · إصلاح انهيارين لنفاد الذاكرة · زر «تحقق من التحديث» يعمل في كل مرة",
+  "at": 1797969017252
 }
