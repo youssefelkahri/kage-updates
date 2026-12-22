@@ -271,7 +271,7 @@
     },
     "apps": {
       "next": {
-        "requireCode": true,
+        "requireCode": false,
         "minCode": 556
       },
       "media": {
