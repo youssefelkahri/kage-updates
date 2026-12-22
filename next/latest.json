@@ -1,8 +1,8 @@
 {
-  "code": 587,
-  "name": "3.0.127",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2d2fb9fe89ac2fd1b088fdf13bb3db979b0f33e6/next/Kage.apk",
-  "sha256": "e670d8f91aa1ceafb20b3160e643b09fda7b963d61c6d15bffb995b9d45806af",
-  "notes": "حارس الذاكرة: يتصرف قبل أن يغلق النظام التطبيق (يوقف الأعمال الجديدة، يمسح الذاكرة المؤقتة، ثم يوقف سؤال المصادر ويبقي الفيديو)",
-  "at": 1797899536575
+  "code": 588,
+  "name": "3.0.128",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/1f8939aa9ceac9af5323cbd68c2fa86b0c20aa6a/next/Kage.apk",
+  "sha256": "041d17aee330f975eff79f6e7be1f5a094b65345ac0c306784270cc13ad82cf4",
+  "notes": "اسم العمل بلا كلمات المواقع (مترجم، مدبلج، مسلسل…) · لا يتكرر الاسم فوق ملصق المصدر في الهيرو",
+  "at": 1797902451614
 }
