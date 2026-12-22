@@ -1,8 +1,8 @@
 {
-  "code": 586,
-  "name": "3.0.126",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/00d8b2d3e1894f5421f9f85e95f36873cedebd7b/next/Kage.apk",
-  "sha256": "711da82aeecb8f9ef967150990127b6868ddbbe60cee0a5cbe702cfd98508ebb",
-  "notes": "إصلاح إغلاق التطبيق لنقص الذاكرة على التلفاز · المصادر تبدأ معًا ما دامت الذاكرة تسمح · واجهة أنعم: اسم العمل يُقاس مرة واحدة · تبويب «الروابط» في كل عمل · تشغيل أسرع بأعلى جودة",
-  "at": 1797891477326
+  "code": 587,
+  "name": "3.0.127",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2d2fb9fe89ac2fd1b088fdf13bb3db979b0f33e6/next/Kage.apk",
+  "sha256": "e670d8f91aa1ceafb20b3160e643b09fda7b963d61c6d15bffb995b9d45806af",
+  "notes": "حارس الذاكرة: يتصرف قبل أن يغلق النظام التطبيق (يوقف الأعمال الجديدة، يمسح الذاكرة المؤقتة، ثم يوقف سؤال المصادر ويبقي الفيديو)",
+  "at": 1797899536575
 }
