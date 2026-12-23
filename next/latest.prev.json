@@ -1,1 +1,7 @@
-{"code": 590, "name": "3.0.130", "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/7ceda272fdfa88035701d516ae2ad2cb83657cd6/next/Kage.apk", "sha256": "85d70fed82bdb4033fcbe2d67e85a3715b667f4c0e1bcc58cd2fbc021323fb3a", "notes": "تشغيل أنعم على التلفاز: البحث في المصادر بالترتيب ويتوقف عند مصدرين · إصلاح انهيارين لنفاد الذاكرة · زر «تحقق من التحديث» يعمل في كل مرة"}
+{
+ "code": 591,
+ "name": "3.0.131",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/0fb58c9e96fc52c6d0cbfbc8c440f2adff162856/next/Kage.apk",
+ "sha256": "5e438489acf3f211041b8a735322b279c7e52afec6d2438641355df4b49ee38a",
+ "notes": "أخف وأسرع على التلفاز: إلغاء الصور المتحركة، والشعارات والصور تُفتح بحجم مكانها، ورئيسية «الكل» لا تعيد سؤال المصادر في كل فتح · الضغط المزدوج على تشغيل لا يفتح مشغلين"
+}
