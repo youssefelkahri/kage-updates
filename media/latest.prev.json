@@ -1,1 +1,7 @@
-{"code": 589, "name": "3.0.129", "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/9f837cada30c12ddc42e39fe120761435f3e2e96/media/KageMedia.apk", "sha256": "50878f6710e8a9de6fb61b7320a6f235babfbd5743bcecff77ea54b06a745f62", "notes": "تحديث كبير: تشغيل أسرع بأعلى جودة، تبويب «الروابط»، «الكل» في الرئيسية، Kage4K، حارس الذاكرة، إصلاح «بانتظار تأكيد المالك»، إشعارات بلا تكرار، وتحسينات كثيرة للتلفاز"}
+{
+ "code": 590,
+ "name": "3.0.130",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/8520e54a6cca21bba70d8d1c8e12edda200a926f/media/KageMedia.apk",
+ "sha256": "6afdcfdf889b72d8680a479d3786ac68e7da7f3ecf56b078bde37281c316cc5f",
+ "notes": "تشغيل أنعم على التلفاز: البحث في المصادر بالترتيب ويتوقف عند مصدرين · إصلاح انهيارين لنفاد الذاكرة · زر «تحقق من التحديث» يعمل في كل مرة"
+}
