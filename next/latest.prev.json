@@ -1,7 +1,7 @@
 {
- "code": 592,
- "name": "3.0.132",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/a5ffcba602e7476f03b3e1ff8c9e781425790ae0/next/Kage.apk",
- "sha256": "6c8b808390bc767e5f3b381cf3c6a915dbd01449173365577d3897a3ef70366f",
- "notes": "• الرئيسية تعرض مصدراً واحداً (أُزيل وضع «الكل») لتخفيف الحمل على التلفاز\n• مطابقة أدق للأعمال: تقرأ الوصف والتاقات والصورة والاسم الأصلي\n• البطاقة غير المؤكدة تُعاد مطابقتها عند فتح صفحتها"
+ "code": 593,
+ "name": "3.0.133",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2ae4c2e2f735e4127a76dcec2e8306af4052f1b5/next/Kage.apk",
+ "sha256": "8a427741e10c419625d65b6181435e53bf3df2950293f925d76cbbe0cd834281",
+ "notes": "• إذا عرض مصدر فيديو قصيراً بدل الحلقة ينتقل التطبيق إلى مصدر آخر، ولا تُحسب الحلقة مشاهدة\n• العثور على الأعمال في المصادر أدق: تُقبل أسماؤها البديلة"
 }
