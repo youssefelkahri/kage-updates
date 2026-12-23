@@ -1,7 +1,7 @@
 {
- "code": 593,
- "name": "3.0.133",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2ae4c2e2f735e4127a76dcec2e8306af4052f1b5/next/Kage.apk",
- "sha256": "8a427741e10c419625d65b6181435e53bf3df2950293f925d76cbbe0cd834281",
- "notes": "• إذا عرض مصدر فيديو قصيراً بدل الحلقة ينتقل التطبيق إلى مصدر آخر، ولا تُحسب الحلقة مشاهدة\n• العثور على الأعمال في المصادر أدق: تُقبل أسماؤها البديلة"
+ "code": 594,
+ "name": "3.0.134",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/4ab5951bdb6cb4a514787d0f33d1ae85df5d5588/next/Kage.apk",
+ "sha256": "0588c0a6d91ac662fe26638a0b1ddbd678731b5ecf8f0e64ee50d010ead273a7",
+ "notes": "• ذاكرة أقل بكثير عند فتح التطبيق مع المصادر الكبيرة\n• تجمّد أقل على التلفاز: «مباشر»، المشغل، الإضافات، والأسماء\n• إذا فشلت كل روابط مصدر في الكتالوج ينتقل المشغل إلى مصدر آخر\n• المصادر تعمل على أجهزة أندرويد 7"
 }
