@@ -1,8 +1,8 @@
 {
-  "code": 590,
-  "name": "3.0.130",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/8520e54a6cca21bba70d8d1c8e12edda200a926f/media/KageMedia.apk",
-  "sha256": "6afdcfdf889b72d8680a479d3786ac68e7da7f3ecf56b078bde37281c316cc5f",
-  "notes": "تشغيل أنعم على التلفاز: البحث في المصادر بالترتيب ويتوقف عند مصدرين · إصلاح انهيارين لنفاد الذاكرة · زر «تحقق من التحديث» يعمل في كل مرة",
-  "at": 1797969583109
+ "code": 593,
+ "name": "3.0.133",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/93ed115ca9b83854217aa8bc9122585264f0959c/media/KageMedia.apk",
+ "sha256": "d50c2e737c479f779b3b9aaa6a4170f956829d843b80037b6dff7e47eb3a094d",
+ "notes": "• أخف على التلفاز: أُلغيت الصور المتحركة، والرئيسية تعرض مصدراً واحداً\n• مطابقة أدق للأعمال: تقرأ الوصف والتاقات والصورة والأسماء البديلة\n• إذا عرض مصدر فيديو قصيراً بدل الحلقة ينتقل التطبيق إلى مصدر آخر\n• الضغط المزدوج على تشغيل لا يفتح مشغلين",
+ "at": 1797993122358
 }
