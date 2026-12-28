@@ -1,8 +1,8 @@
 {
-  "code": 65,
-  "name": "1.4.10",
+  "code": 66,
+  "name": "1.4.11",
   "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/main/reader/MegaReader.apk",
-  "sha256": "375d8b53d7ce705750adeeb92233e90233650202b5f2fc020796e8798bb3af14",
+  "sha256": "62963775c6181c42ac544246e05fa789906b5fcf2d9d029e4db8c2f4fe55687d",
   "size": 5458127,
-  "notes": "إصلاح انهيار نادر عند قراءة المصادر المثبّتة أثناء تحديثها في الخلفية."
+  "notes": "متانة أكثر: إصلاح فحوص قد تسبب انهياراً، وأزرار أسهل في اللمس، وتنظيف أكواد قديمة."
 }
