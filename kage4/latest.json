@@ -1,0 +1,11 @@
+{
+ "code": 43,
+ "version": "1.5.5",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/939ecdace3d8fd7030359be09082ab6f7c97e295/kage4/Kage.apk",
+ "sha256": "8339750717a096e831b44a9b43cb76f548c3726b247b4ae7d351a8251b116985",
+ "notes": {
+  "ar": "مشغل جديد للبث المباشر وفتح أسرع للقنوات، صفحة العمل تبقى في مكانها عند الرجوع من المشغل، إصلاحات في «أكمل المشاهدة»، وقسم للتواصل والدعم.",
+  "en": "A new live TV player and faster channels, a work's page that stays where you left it, fixes to Continue watching, and a contact and support section.",
+  "fr": "Nouveau lecteur pour le direct et chaînes plus rapides, la page d'une œuvre reste où vous l'aviez laissée, corrections dans Reprendre, et une section contact et soutien."
+ }
+}
