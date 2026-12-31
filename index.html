@@ -282,7 +282,7 @@ footer li{margin-inline-start:20px}footer a{text-decoration:underline;text-under
 </section>
 
 <section class="lite in" id="lite">
-  <div><img class="ic" src="site/img/icon-lite.svg" alt=""><h2>كاجي لايت، الخفيف</h2><p>صغير الحجم وبسيط، بالمشاهدة نفسها على الهاتف والتلفاز. اختره إن كان جهازك قديماً أو مساحته قليلة.</p><a class="btn" href="#" data-get="lite"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 18h14" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>تحميل كاجي لايت</a><p id="lcode" style="margin:14px 0 0"></p></div>
+  <div><img class="ic" src="site/img/icon-lite.svg" alt=""><h2>كاجي لايت، الخفيف</h2><p>صغير الحجم وبسيط، بالمشاهدة نفسها على الهاتف والتلفاز. اختره إن كان جهازك قديماً أو مساحته قليلة.</p><a class="btn" href="#" data-get="lite"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 18h14" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>تحميل كاجي لايت</a><p id="lcode" style="margin:14px 0 0"></p><p style="margin:4px 0 0">أو اكتب الرابط <bdi>is.gd/getkagelite</bdi></p></div>
   <div class="lv"><canvas aria-hidden="true"></canvas><button aria-label="شغّل إنترو كاجي لايت"><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l13 8-13 8z" fill="currentColor"/></svg>شاهد الإنترو</span></button></div>
 </section>
 
@@ -427,13 +427,12 @@ function theme(k){$$('.chips button').forEach(function(b){b.setAttribute('aria-p
  $$('#bt img,#bh img').forEach(function(m){m.classList.toggle('on',m.dataset.k===k)});TK=k;$('#ds').textContent=t(TH[k][0]);$('.th').style.background=TH[k][1]}
 $$('.chips button').forEach(function(b){b.onclick=function(){theme(b.dataset.k)}});theme('K');
 $('.chips').onkeydown=function(e){var d=(e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0)*(LG==='ar'?1:-1);if(!d)return;var a=$$('.chips button'),n=a[a.indexOf(document.activeElement)+d];if(n){e.preventDefault();n.focus()}};
-var A={kage:{apk:'https://is.gd/kageapp',code:'7945761'},lite:{apk:'https://github.com/youssefelkahri/Kage-lite/releases/latest/download/Kage-Lite.apk',code:'8375212'}},say;
+var A={kage:{apk:'https://is.gd/kageapp',code:'7945761'},lite:{apk:'https://is.gd/getkagelite',code:'6521137'}},say;
 function toast(t){$('.toast').textContent=t;$('.toast').classList.add('on');clearTimeout(say);say=setTimeout(function(){$('.toast').classList.remove('on')},3500)}
 $$('[data-get]').forEach(function(a){var x=A[a.dataset.get];a.href=x.apk;a.onclick=function(e){if(x.wait){e.preventDefault();toast(t('يُضاف رابط التحميل عند نزول التطبيق'))}}});
 function late(){var cd=A.kage.code;$('#code').textContent=cd||t('قريباً');$('#code').classList.toggle('soon',!cd);$('#cl').textContent=t(cd?'اكتب هذا الرمز في Downloader':'رمز التلفاز');$('#lcode').textContent=A.lite.wait?t('قريباً'):t('رمز التلفاز')+' '+A.lite.code;
  $$('[data-ver]').forEach(function(e){var n=VER[e.dataset.ver];if(!n)return;var c=LG==='ar'?'، ':', ';e.textContent=e.dataset.ver==='media'?n:(e.closest('.meta')?t('الإصدار')+' '+n+c:c+t('الإصدار')+' '+n);e.hidden=false})}
 var VER={};late();
-fetch('https://api.github.com/repos/youssefelkahri/Kage-lite/releases/latest').then(function(r){if(r.status===404){A.lite.wait=1;late();return}if(r.ok)return r.json().then(function(j){A.lite.wait=!(j.assets||[]).some(function(a){return a.name==='Kage-Lite.apk'});if(!A.lite.wait)VER.lite=(j.tag_name||'').replace(/^v/,'');late()})}).catch(function(){});
 $$('.lng button').forEach(function(b){b.onclick=function(){LG=b.dataset.l;try{localStorage.kageLang=LG}catch(e){}if(lp)lp.stop();speak();rest();late();theme(TK);showK(hi)}});
 var lc=$('.lv canvas'),lb=$('.lv button'),lp=null;
 function rest(){if(!lp){KageIntro.still(lc,LG==='ar'?'la':'le',140);lb.style.display=''}}
