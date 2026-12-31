@@ -1,0 +1,12 @@
+{
+ "code": 16,
+ "version": "0.9.4",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/5ac38d2a63a6a65d36607b9087fbff7e5ea4088f/lite/KageLite.apk",
+ "size": 10516436,
+ "sha256": "f3466ff0dfd031bc685311e3ed563afd26a371851ae10890e043597c49cb0d99",
+ "notes": {
+  "ar": "مقدمة جديدة عند الفتح\nتحديث من داخل التطبيق\nصفحة «حول» وفيها القناة والسورس والدعم",
+  "en": "A new opening at start\nUpdates from inside the app\nAn About page with the channel, source and support links",
+  "fr": "Une nouvelle ouverture au démarrage\nMises à jour depuis l’application\nUne page À propos avec le canal, le code et les liens de soutien"
+ }
+}
