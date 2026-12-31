@@ -1,11 +1,11 @@
 {
- "code": 43,
- "version": "1.5.5",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/939ecdace3d8fd7030359be09082ab6f7c97e295/kage4/Kage.apk",
- "sha256": "8339750717a096e831b44a9b43cb76f548c3726b247b4ae7d351a8251b116985",
+ "code": 44,
+ "version": "1.5.6",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/010cf50ac108ba10168530931fccfa651fb89ca9/kage4/Kage.apk",
+ "sha256": "9eb397d5cf1ebc0dda4d5cf08ee2979fcee0ad4b2436426a287913838df3cd83",
  "notes": {
-  "ar": "مشغل جديد للبث المباشر وفتح أسرع للقنوات، صفحة العمل تبقى في مكانها عند الرجوع من المشغل، إصلاحات في «أكمل المشاهدة»، وقسم للتواصل والدعم.",
-  "en": "A new live TV player and faster channels, a work's page that stays where you left it, fixes to Continue watching, and a contact and support section.",
-  "fr": "Nouveau lecteur pour le direct et chaînes plus rapides, la page d'une œuvre reste où vous l'aviez laissée, corrections dans Reprendre, et une section contact et soutien."
+  "ar": "إذا كانت صفحة الفيلم الأولى في المصدر فارغة، يجرّب كاجي الصفحات الأخرى للفيلم نفسه.",
+  "en": "When a source's first page for a film is empty, Kage now tries its other pages of the same film.",
+  "fr": "Si la première page d'un film est vide chez une source, Kage essaie ses autres pages du même film."
  }
 }
