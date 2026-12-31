@@ -1,11 +1,11 @@
 {
- "code": 45,
- "version": "1.5.7",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2e98f65ac0bcc5bbe97f19a25e480b7216d440a2/kage4/Kage.apk",
- "sha256": "dc3a32b25f1d1aef6f754743bdf14c044a0a8d667d8c7e3f469e7397bcd4960b",
+ "code": 46,
+ "version": "1.5.8",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/808bb01f4a58f98738292458c4bac919795baa8d/kage4/Kage.apk",
+ "sha256": "3d05e0a07c47c4f5b4ffbf90b1bb2f2554c541ef6bfd534ab5f0fbf094b5f226",
  "notes": {
-  "ar": "إصلاح مصادر عربية كانت لا تعطي روابط مثل ArabSeed وMovizLand وCimaClub، وتصحيح طلب تخطّي المقدمة للأفلام.",
-  "en": "Fixes Arabic sources that gave no links, such as ArabSeed, MovizLand and CimaClub, and the intro-skip request for films.",
-  "fr": "Correction de sources arabes qui ne donnaient aucun lien (ArabSeed, MovizLand, CimaClub) et de la demande de saut d'intro pour les films."
+  "ar": "إصلاح انهيار عند العودة إلى التطبيق إذا كانت إضافة قد فتحت نافذة خاصة بها.",
+  "en": "Fixes a crash on coming back to the app when an extension had left its own window open.",
+  "fr": "Correction d'un plantage au retour dans l'application quand une extension avait laissé sa propre fenêtre ouverte."
  }
 }
