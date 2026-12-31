@@ -1,11 +1,11 @@
 {
- "code": 44,
- "version": "1.5.6",
- "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/010cf50ac108ba10168530931fccfa651fb89ca9/kage4/Kage.apk",
- "sha256": "9eb397d5cf1ebc0dda4d5cf08ee2979fcee0ad4b2436426a287913838df3cd83",
+ "code": 45,
+ "version": "1.5.7",
+ "url": "https://raw.githubusercontent.com/youssefelkahri/kage-updates/2e98f65ac0bcc5bbe97f19a25e480b7216d440a2/kage4/Kage.apk",
+ "sha256": "dc3a32b25f1d1aef6f754743bdf14c044a0a8d667d8c7e3f469e7397bcd4960b",
  "notes": {
-  "ar": "إذا كانت صفحة الفيلم الأولى في المصدر فارغة، يجرّب كاجي الصفحات الأخرى للفيلم نفسه.",
-  "en": "When a source's first page for a film is empty, Kage now tries its other pages of the same film.",
-  "fr": "Si la première page d'un film est vide chez une source, Kage essaie ses autres pages du même film."
+  "ar": "إصلاح مصادر عربية كانت لا تعطي روابط مثل ArabSeed وMovizLand وCimaClub، وتصحيح طلب تخطّي المقدمة للأفلام.",
+  "en": "Fixes Arabic sources that gave no links, such as ArabSeed, MovizLand and CimaClub, and the intro-skip request for films.",
+  "fr": "Correction de sources arabes qui ne donnaient aucun lien (ArabSeed, MovizLand, CimaClub) et de la demande de saut d'intro pour les films."
  }
 }
