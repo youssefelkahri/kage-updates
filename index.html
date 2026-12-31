@@ -71,7 +71,7 @@ html.wait body{visibility:hidden}
 .intro{position:fixed;inset:0;z-index:50;background:#000;transition:opacity .45s,visibility .45s}
 .intro.off{opacity:0;visibility:hidden}
 .intro canvas{width:100%;height:100%;display:block}
-.nointro .intro{display:none}
+
 
 section{padding:clamp(64px,9vw,130px) 0}
 .in{padding-inline:var(--pad)}
@@ -193,7 +193,7 @@ footer{padding:44px var(--pad) 60px;font-size:14px;color:var(--soft)}
 footer>svg{width:104px;margin-bottom:18px}
 footer summary{font-size:14px;justify-content:flex-start;padding:10px 0}footer details{border:0}
 footer li{margin-inline-start:20px}footer a{text-decoration:underline;text-underline-offset:3px}
-@media(prefers-reduced-motion:reduce){.intro{display:none}*{transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media(max-height:480px) and (min-width:640px){.hero{padding:76px var(--pad) 24px}.hero h1{font-size:32px}.hero p{margin:8px 0 14px;font-size:15px}.hero .meta{margin-top:8px}.cap{margin-top:6px}.hero .btn{min-height:48px}}
 .hero .meta{text-wrap:balance}
 @media(max-width:639px),(max-width:860px) and (orientation:portrait){.hero .meta{margin-inline:auto}}
@@ -202,7 +202,6 @@ footer li{margin-inline-start:20px}footer a{text-decoration:underline;text-under
 </style>
 </head>
 <body>
-<script>try{if(sessionStorage.kIntro)document.documentElement.classList.add('nointro');sessionStorage.kIntro=1}catch(e){}</script>
 <div class="intro" id="intro"><canvas aria-hidden="true"></canvas></div>
 
 <header class="nav">
@@ -438,18 +437,18 @@ fetch('https://api.github.com/repos/youssefelkahri/Kage-lite/releases/latest').t
 $$('.lng button').forEach(function(b){b.onclick=function(){LG=b.dataset.l;try{localStorage.kageLang=LG}catch(e){}if(lp)lp.stop();speak();rest();late();theme(TK);showK(hi)}});
 var lc=$('.lv canvas'),lb=$('.lv button'),lp=null;
 function rest(){if(!lp){KageIntro.still(lc,LG==='ar'?'la':'le',140);lb.style.display=''}}
-lb.onclick=function(){if(calm)return;lb.style.display='none';lp=KageIntro.play(lc,LG==='ar'?'la':'le',{end:function(){lp=null;rest()}});if(Snd)lp.sound(Snd).catch(function(){})};
+lb.onclick=function(){lb.style.display='none';lp=KageIntro.play(lc,LG==='ar'?'la':'le',{end:function(){lp=null;rest()}});if(Snd)lp.sound(Snd).catch(function(){})};
 addEventListener('resize',rest);rest();
 (function(){var o=$('#intro'),p;
  function gone(){o.classList.add('off');setTimeout(function(){o.remove()},500)}
- if(de.classList.contains('nointro')||calm){o.remove();return}
+ 
  scrollTo(0,0);var cv=o.querySelector('canvas'),EV=['pointerup','touchend','click','keydown'],rest0,wait;
  function off(){EV.forEach(function(e){document.removeEventListener(e,first,true)})}
  function on(){if(Snd)p.sound(Snd).then(off,function(){})}
  function go(){if(p)return;clearTimeout(wait);if(rest0)rest0();p=KageIntro.play(cv,'k',{idle:!!rest0,target:function(){var r=$('.kw svg').getBoundingClientRect();return {s:r.width/178,x:r.left,y:r.top}},end:function(){off();gone()}})}
  var busy=0;function first(){if(!Snd||!Snd.paused||busy)return;busy=1;setTimeout(function(){busy=0},400);go();on()}
  EV.forEach(function(e){document.addEventListener(e,first,true)});
- if(!Snd)go();else Snd.free().then(function(ok){if(p)return;if(ok){go();on()}else{rest0=KageIntro.idle(cv,'k');wait=setTimeout(function(){go()},8000)}})})();
+ if(!Snd)go();else Snd.free().then(function(ok){if(p)return;if(ok){go();on()}else{rest0=KageIntro.idle(cv,'k');wait=setTimeout(function(){go()},2500)}})})();
 $$('.ctl button').forEach(function(b){b.onclick=function(){var k=b.dataset.z?'z':'c';$('#sub').style.setProperty('--'+k,b.dataset[k]);
  $$('.ctl button[data-'+k+']').forEach(function(x){x.setAttribute('aria-pressed',x===b)})}});
 $$('.seg button').forEach(function(b){b.onclick=function(){$$('.seg button').forEach(function(x){x.setAttribute('aria-pressed',x===b);$('#'+x.dataset.w).hidden=x!==b})}});
